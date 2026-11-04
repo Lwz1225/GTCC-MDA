@@ -1,0 +1,10 @@
+# Package versions recorded from the development environment.
+# Install a hardware-compatible PyTorch build when using CUDA.
+torch==2.12.1
+torch-geometric==2.8.0
+numpy==2.5.0
+pandas==3.0.4
+scipy==1.18.0
+scikit-learn==1.9.0
+matplotlib==3.11.0
+openpyxl==3.1.5

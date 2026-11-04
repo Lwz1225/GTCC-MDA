@@ -1,0 +1,12 @@
+Acc [0.9193, 0.917, 0.9034, 0.9295, 0.9178]
+Pre [0.9403, 0.9142, 0.9007, 0.9257, 0.9006]
+Recall [0.8955, 0.9205, 0.9068, 0.9341, 0.9392]
+F1 [0.9173, 0.9173, 0.9037, 0.9299, 0.9195]
+Auc [0.958, 0.9635, 0.9472, 0.9714, 0.9658]
+Prc [0.9568, 0.9681, 0.9477, 0.9692, 0.9667]
+AUC mean: 0.9612, standard deviation: 0.0082
+Accuracy mean: 0.9174, standard deviation: 0.0083
+Precision mean: 0.9163, standard deviation: 0.0152
+Recall mean: 0.9192, standard deviation: 0.0164
+F1-score mean: 0.9175, standard deviation: 0.0083
+PRC mean: 0.9617, standard deviation: 0.0083

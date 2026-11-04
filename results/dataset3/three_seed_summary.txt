@@ -1,0 +1,49 @@
+Dataset 3
+Seeds: [42, 2024, 3407]
+Five test folds per seed.
+Within each seed: arithmetic five-fold mean and population SD (ddof=0).
+Across seeds: mean of seed-level five-fold means and sample SD (ddof=1).
+Fifteen fold values are not pooled to estimate the reported across-seed SD.
+
+seed=42
+  Accuracy: 0.914480 +/- 0.007227 (five-fold SD)
+  Precision: 0.918660 +/- 0.017152 (five-fold SD)
+  Recall: 0.910000 +/- 0.008963 (five-fold SD)
+  F1: 0.914140 +/- 0.006396 (five-fold SD)
+  AUC: 0.961260 +/- 0.002307 (five-fold SD)
+  AUPR: 0.960000 +/- 0.007423 (five-fold SD)
+  Best epochs: [379, 865, 936, 691, 264]
+  Validation AUC: [0.9584, 0.9629, 0.9352, 0.9626, 0.9596]
+  Validation AUPR: [0.9592, 0.9677, 0.9397, 0.9625, 0.9627]
+
+seed=2024
+  Accuracy: 0.902260 +/- 0.007931 (five-fold SD)
+  Precision: 0.901880 +/- 0.019968 (five-fold SD)
+  Recall: 0.903540 +/- 0.009340 (five-fold SD)
+  F1: 0.902480 +/- 0.006389 (five-fold SD)
+  AUC: 0.957320 +/- 0.003646 (five-fold SD)
+  AUPR: 0.960040 +/- 0.004265 (five-fold SD)
+  Best epochs: [846, 475, 938, 712, 837]
+  Validation AUC: [0.9644, 0.9545, 0.9476, 0.9572, 0.9605]
+  Validation AUPR: [0.9687, 0.9589, 0.9511, 0.9569, 0.9642]
+
+seed=3407
+  Accuracy: 0.909760 +/- 0.012340 (five-fold SD)
+  Precision: 0.910340 +/- 0.018691 (five-fold SD)
+  Recall: 0.909540 +/- 0.014569 (five-fold SD)
+  F1: 0.909800 +/- 0.011939 (five-fold SD)
+  AUC: 0.960580 +/- 0.009205 (five-fold SD)
+  AUPR: 0.962340 +/- 0.011382 (five-fold SD)
+  Best epochs: [684, 300, 360, 683, 697]
+  Validation AUC: [0.9588, 0.9441, 0.9533, 0.9635, 0.9451]
+  Validation AUPR: [0.9644, 0.9508, 0.9552, 0.9636, 0.955]
+
+Across 3 seeds (SD between seed means):
+Accuracy: 0.908833 +/- 0.006162
+Precision: 0.910293 +/- 0.008390
+Recall: 0.907693 +/- 0.003604
+F1: 0.908807 +/- 0.005893
+AUC: 0.959720 +/- 0.002106
+AUPR: 0.960793 +/- 0.001340
+
+Curve legend values use these recorded metric means, not the integral of a mean curve.

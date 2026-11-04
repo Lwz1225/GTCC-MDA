@@ -1,0 +1,86 @@
+{
+  "created_at_utc": "2026-11-01T12:54:49.499864+00:00",
+  "datasets": [
+    1,
+    2,
+    3
+  ],
+  "seeds": [
+    42,
+    2024,
+    3407
+  ],
+  "n_folds_per_seed": 5,
+  "n_points": 1001,
+  "training_performed": false,
+  "smoothing": false,
+  "excluded_coordinates": 0,
+  "coordinate_unit": "fraction [0,1]",
+  "mean_rule": "five-fold curve mean within each seed, then arithmetic mean of 3 seed curves",
+  "spread_rule": "pointwise sample SD across 3 seed curves; ddof=1; clipped +/-1 SD band, not CI",
+  "legend_rule": "Use recorded AUC/AUPR means and between-seed sample SD; never substitute the integral of an averaged curve",
+  "source_metadata_sha256": "3ba0f186cfa5ee1a89a810e50db560176abdea32b0667c24c2a2540f9117ebcf",
+  "source_files": [
+    {
+      "dataset": 1,
+      "kind": "roc",
+      "path": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\plot_data\\dataset1_roc.csv",
+      "sha256": "80b16eaca1c6ad35c874797faa30ac81560c8e84f28ac0fc45fb2fbda335c2ae",
+      "rows": 1001
+    },
+    {
+      "dataset": 1,
+      "kind": "pr",
+      "path": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\plot_data\\dataset1_pr.csv",
+      "sha256": "a69d3bab64a4ce93b7b1e2fb41a70de9c1754309fcde8f08fc333decd82e89c6",
+      "rows": 1001
+    },
+    {
+      "dataset": 2,
+      "kind": "roc",
+      "path": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\plot_data\\dataset2_roc.csv",
+      "sha256": "7817c4a78ea31995bacb6e595957ba76b3ecf99cfb64ac84442d3b460ce6e574",
+      "rows": 1001
+    },
+    {
+      "dataset": 2,
+      "kind": "pr",
+      "path": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\plot_data\\dataset2_pr.csv",
+      "sha256": "2a058e3b6c3346152cec629323e5df53b1ef883db633af8911085f14b74eb60b",
+      "rows": 1001
+    },
+    {
+      "dataset": 3,
+      "kind": "roc",
+      "path": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\plot_data\\dataset3_roc.csv",
+      "sha256": "b3ac4f53d5c45cecb5a21bd04d4124460432b62139192ee2aae2bf208e9f5fea",
+      "rows": 1001
+    },
+    {
+      "dataset": 3,
+      "kind": "pr",
+      "path": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\plot_data\\dataset3_pr.csv",
+      "sha256": "02a03b340af58eca8441733b919d2ce90b2118433fa364ab97bc4ea0272a6e0c",
+      "rows": 1001
+    }
+  ],
+  "output_files": [
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\dataset1_mean_roc.csv",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\dataset1_mean_pr.csv",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\dataset1_mean_roc_pr.png",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\dataset1_mean_roc_pr.pdf",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\dataset1_mean_roc_pr.svg",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\dataset2_mean_roc.csv",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\dataset2_mean_pr.csv",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\dataset2_mean_roc_pr.png",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\dataset2_mean_roc_pr.pdf",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\dataset2_mean_roc_pr.svg",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\dataset3_mean_roc.csv",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\dataset3_mean_pr.csv",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\dataset3_mean_roc_pr.png",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\dataset3_mean_roc_pr.pdf",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\dataset3_mean_roc_pr.svg",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\mean_roc_curves.csv",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\mean_pr_curves.csv"
+  ]
+}

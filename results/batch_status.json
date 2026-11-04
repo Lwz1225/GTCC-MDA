@@ -1,0 +1,127 @@
+{
+  "owner": "GTCC_MDA_Multi_Seed",
+  "batch_id": "d68fe68189a844e8bc2ca2da9c308b1b",
+  "started": "2026-11-01T18:37:03+08:00",
+  "datasets": [
+    1,
+    2,
+    3
+  ],
+  "seeds": [
+    42,
+    2024,
+    3407
+  ],
+  "train_args": [],
+  "aggregate_only": false,
+  "resume": false,
+  "aggregate_valid": true,
+  "jobs": [
+    {
+      "dataset": 1,
+      "seed": 42,
+      "status": "completed",
+      "action": "overwrite"
+    },
+    {
+      "dataset": 1,
+      "seed": 2024,
+      "status": "completed",
+      "action": "overwrite"
+    },
+    {
+      "dataset": 1,
+      "seed": 3407,
+      "status": "completed",
+      "action": "overwrite"
+    },
+    {
+      "dataset": 2,
+      "seed": 42,
+      "status": "completed",
+      "action": "overwrite"
+    },
+    {
+      "dataset": 2,
+      "seed": 2024,
+      "status": "completed",
+      "action": "overwrite"
+    },
+    {
+      "dataset": 2,
+      "seed": 3407,
+      "status": "completed",
+      "action": "overwrite"
+    },
+    {
+      "dataset": 3,
+      "seed": 42,
+      "status": "completed",
+      "action": "overwrite"
+    },
+    {
+      "dataset": 3,
+      "seed": 2024,
+      "status": "completed",
+      "action": "overwrite"
+    },
+    {
+      "dataset": 3,
+      "seed": 3407,
+      "status": "completed",
+      "action": "overwrite"
+    }
+  ],
+  "status": "completed",
+  "updated": "2026-11-01T20:54:49+08:00",
+  "previous_output_cleanup": {
+    "policy": "overwrite",
+    "removed_file_count": 181
+  },
+  "current_job": {
+    "dataset": 3,
+    "seed": 3407
+  },
+  "aggregate_output_paths": [
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\plot_data\\dataset1_roc.csv",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\plot_data\\dataset1_pr.csv",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\three_seed_summary.txt",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\mean_metrics.csv",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\plot_data\\dataset2_roc.csv",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\plot_data\\dataset2_pr.csv",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2\\three_seed_summary.txt",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2\\mean_metrics.csv",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\plot_data\\dataset3_roc.csv",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\plot_data\\dataset3_pr.csv",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3\\three_seed_summary.txt",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3\\mean_metrics.csv",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\fold_metrics.csv",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\seed_metrics.csv",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset_metrics.csv",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\plot_metrics_long.csv",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\all_results.txt",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\aggregation_metadata.json"
+  ],
+  "mean_curve_plot_status": "completed",
+  "mean_curve_output_paths": [
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\dataset1_mean_roc.csv",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\dataset1_mean_pr.csv",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\dataset1_mean_roc_pr.png",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\dataset1_mean_roc_pr.pdf",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\dataset1_mean_roc_pr.svg",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\dataset2_mean_roc.csv",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\dataset2_mean_pr.csv",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\dataset2_mean_roc_pr.png",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\dataset2_mean_roc_pr.pdf",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\dataset2_mean_roc_pr.svg",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\dataset3_mean_roc.csv",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\dataset3_mean_pr.csv",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\dataset3_mean_roc_pr.png",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\dataset3_mean_roc_pr.pdf",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\dataset3_mean_roc_pr.svg",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\mean_roc_curves.csv",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves\\mean_pr_curves.csv"
+  ],
+  "mean_curve_plot_log": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\mean_curves_plot.log",
+  "mean_curve_plot_error": null
+}

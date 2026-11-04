@@ -1,0 +1,13 @@
+{
+  "drug_fingerprint_sha256": "62c340bc7f184ce627160af0110c824915ae50742a7eee00f478c9556a09cc60",
+  "gip_implementation": "legacy_l2_width_v1",
+  "graph_k": 30,
+  "metabolite_fingerprint_sha256": "9b1e933ae5830b09c87912dbbf57f05da7a61b483c9721d401e26d7ab480262d",
+  "shape": [
+    415,
+    649
+  ],
+  "snf_iterations": 10,
+  "snf_k": 20,
+  "training_matrix_sha256": "d2e6dd67bf46bcb8bddd939562f1311a335ed66c9ab52763ba2c1689c4d0c593"
+}

@@ -1,0 +1,28 @@
+seed=2024
+dataset_dir=E:\论文投稿\第六篇\graphormer-NAG-server-data1\Dataset2
+args Namespace(seed=2024, epochs=1000, lr=None, weight_decay=0.0005, dropout=0.2, attention_dropout=0.2, tot_updates=1000, warmup_updates=50, warmup_ratio=0.05, peak_lr=0.001, end_lr=0.0001, lr_power=1.0, min_delta=0.0001, metric_threshold_steps=1000, pe_dim=15, hops=1, graphformer_layers=1, n_heads=8, node_input=64, node_hidden=128, node_output=64, ffn_dim=256, GCNII_layers=20, gcn_hidden=64, gcnii_alpha=0.1, gcnii_theta=1.0, contrast_weight=0.5, contrast_temperature=0.2, contrast_balance=0.5, contrast_dim=64, aux_weight=0.7, decoder_hidden=128, k_folds=5, inner_val_ratio=0.2, dataset_dir=WindowsPath('E:/论文投稿/第六篇/graphormer-NAG-server-data1/Dataset2'), result_dir=WindowsPath('E:/论文投稿/第六篇/graphormer-NAG-server-data1/GTCC_MDA_Multi_Seed/results/dataset2'), preprocess_dir=WindowsPath('E:/论文投稿/第六篇/graphormer-NAG-server-data1/GTCC_MDA_Multi_Seed/preprocessed/dataset2'), snf_k=20, snf_iterations=10, graph_k=30)
+## Inner-validation model selection (not outer-test performance)
+Fold 1: Best epoch 406, Inner Val AUC: 0.9544, Inner Val PRC: 0.9568
+Fold 2: Best epoch 752, Inner Val AUC: 0.9658, Inner Val PRC: 0.9697
+Fold 3: Best epoch 234, Inner Val AUC: 0.9410, Inner Val PRC: 0.9444
+Fold 4: Best epoch 396, Inner Val AUC: 0.9627, Inner Val PRC: 0.9653
+Fold 5: Best epoch 445, Inner Val AUC: 0.9562, Inner Val PRC: 0.9602
+Best epoch [406, 752, 234, 396, 445]
+Inner Val AUC [0.9544, 0.9658, 0.941, 0.9627, 0.9562]
+Inner Val PRC [0.9568, 0.9697, 0.9444, 0.9653, 0.9602]
+Best epoch mean: 446.6000, standard deviation: 168.9255
+Inner Val AUC mean: 0.9560, standard deviation: 0.0086
+Inner Val PRC mean: 0.9593, standard deviation: 0.0087
+## Outer-test performance (final reporting only)
+Acc [0.8737, 0.918, 0.879, 0.8952, 0.9021]
+Pre [0.8458, 0.9214, 0.8264, 0.8889, 0.875]
+Recall [0.914, 0.914, 0.9597, 0.9032, 0.9383]
+F1 [0.8786, 0.9177, 0.8881, 0.896, 0.9056]
+Auc [0.9429, 0.971, 0.9507, 0.9533, 0.9611]
+Prc [0.9446, 0.9736, 0.9438, 0.9565, 0.9626]
+AUC mean: 0.9558, standard deviation: 0.0096
+Accuracy mean: 0.8936, standard deviation: 0.0160
+Precision mean: 0.8715, standard deviation: 0.0332
+Recall mean: 0.9258, standard deviation: 0.0205
+F1-score mean: 0.8972, standard deviation: 0.0136
+PRC mean: 0.9562, standard deviation: 0.0112
