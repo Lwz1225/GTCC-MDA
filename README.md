@@ -4,12 +4,17 @@
 
 GTCC-MDA uses two graph views to represent complementary relationships. A local GCNII branch encodes metabolite and drug similarity networks constructed through molecular-fingerprint/GIP fusion and weighted mutual-KNN selection. A global graph Transformer branch encodes Laplacian positional information and multi-hop contexts from the metabolite–drug association graph. Bidirectional multi-positive contrastive learning coordinates the projected representations, while branch-specific decoders and learnable late fusion combine their predictions.
 
+![Overview of the GTCC-MDA framework](assets/gtcc-mda-framework.png)
+
+**Figure 1. Overview of GTCC-MDA for metabolite–drug association prediction.** (A) Data collection, molecular features, and similarity-network construction. (B) Local structural encoding with GCNII. (C) Global association-context encoding with a graph Transformer. (D) Local–global collaborative contrastive learning, branch-specific prediction, and learnable late fusion. [Download the original PDF](assets/gtcc-mda-framework.pdf).
+
 Self-contained code and prepared inputs for GTCC-MDA metabolite–drug association prediction. The default experiment runs five-fold cross-validation on three datasets with random seeds **42, 2024, and 3407**. It saves each run separately, aggregates the seed-level results, and draws mean ROC and precision–recall curves.
 
 ## Repository structure
 
 ```text
 .
+├── assets/                  # Framework image and original PDF
 ├── dataset/
 │   ├── dataset1/
 │   ├── dataset2/
