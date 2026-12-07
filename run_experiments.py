@@ -29,7 +29,7 @@ import uuid
 
 HERE = Path(__file__).resolve().parent
 WORKSPACE = HERE.parent
-OWNER = "GTCC_MDA_Multi_Seed"
+OWNER = "GTCC_MDA_Multi_Seed_Val_Accuracy_Refit"
 STATE_VERSION = 1
 REQUIRED_INPUTS = (
     "association_matrix.csv", "Drug_Fingerprint_sim.csv", "Metabolite_Fingerprint_sim.csv",
@@ -40,6 +40,7 @@ REQUIRED_OUTPUTS = (
     "fusion_weights.csv", "fusion_weight_history.csv", "branch_contributions.csv",
     "fusion_weights.png", "fusion_weights.pdf", "test_auc.pdf", "test_prc.pdf",
     "experiment_config.json",
+    "classification_thresholds.csv", "validation_predictions.csv",
 )
 ROUTING_OPTIONS = ("--seed", "--dataset", "--dataset_dir", "--result_dir", "--preprocess_dir", "--k_folds")
 RETRY_STATES = {"failed", "interrupted", "incomplete", "running", "validating"}
@@ -81,8 +82,8 @@ def protect_original_directories(path):
     resolved = Path(path).expanduser().resolve()
     protected = [WORKSPACE / f"GTCC_MDA_dataset{number}" for number in (1, 2, 3)]
     protected += [WORKSPACE / f"Dataset{number}" for number in (1, 2, 3)]
-    protected += [HERE / "models", HERE / "dataset", WORKSPACE / "GTCC_MDA_Multi_Seed"]
-    if resolved in {WORKSPACE.resolve(), HERE.resolve()} or any(resolved == root.resolve() or resolved.is_relative_to(root.resolve()) for root in protected):
+    protected += [HERE / "models"]
+    if resolved == WORKSPACE.resolve() or any(resolved == root.resolve() or resolved.is_relative_to(root.resolve()) for root in protected):
         raise ValueError(f"Results and caches must stay outside model source directories: {resolved}")
     return resolved
 
@@ -186,7 +187,7 @@ def child_environment(seed):
 
 def make_job(options, dataset, seed):
     model_dir = HERE / "models" / f"dataset{dataset}"
-    dataset_dir = HERE / "dataset" / f"dataset{dataset}"
+    dataset_dir = HERE / "dataset" / f"Dataset{dataset}"
     result_parent = options.results_dir / f"dataset{dataset}"
     seed_dir = result_parent / f"seed_{seed}"
     preprocess = options.preprocess_dir / f"dataset{dataset}"

@@ -1,0 +1,14 @@
+﻿Item,Value
+Dataset1 unique association pairs,2204
+Dataset2 unique association pairs,1861
+Overlapping pairs removed by ID,1732
+Dataset3 unique association pairs,2333
+Dataset3 drugs,673
+Dataset3 metabolites,447
+Dataset1-only pairs,472
+Dataset2-only pairs,129
+Shared drugs,559
+Shared metabolites,396
+Drug fingerprint method,"Morgan radius 2, 1024-bit, Tanimoto"
+Metabolite fingerprint method,"Morgan radius 2, 1024-bit, Tanimoto"
+GIP/SNF full-network files,Not generated; rebuilt from each training fold by the no-leakage implementation

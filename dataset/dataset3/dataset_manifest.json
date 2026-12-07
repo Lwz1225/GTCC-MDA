@@ -1,0 +1,24 @@
+{
+  "dataset": "Dataset3",
+  "source_workbooks": [
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\Dataset1\\Drug-Metabolite.xlsx",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\Dataset2\\HMDB_Drug-Metabolite.xlsx"
+  ],
+  "deduplication_key": [
+    "DrugBank ID",
+    "HMDB ID"
+  ],
+  "deduplication_rule": "One association per (DrugBank ID, HMDB ID); Dataset1 detailed metadata is retained for duplicate pairs and source membership is recorded in pair_provenance.csv.",
+  "entity_order": "Dataset1 order followed by Dataset2-only entities",
+  "n_associations": 2333,
+  "n_drugs": 673,
+  "n_metabolites": 447,
+  "static_files": [
+    "association_matrix.csv",
+    "Drug_mol2vec.csv",
+    "Metabolite_mol2vec.csv",
+    "Drug_Fingerprint_sim.csv",
+    "Metabolite_Fingerprint_sim.csv"
+  ],
+  "leakage_safe_note": "Association-derived GIP, SNF, and mutual-KNN networks are intentionally not precomputed here. The no-leakage training code rebuilds them within each fold."
+}

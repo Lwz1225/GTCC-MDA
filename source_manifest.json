@@ -1,0 +1,176 @@
+{
+  "purpose": "Historical provenance of the original Multi_Seed copy. Hashes below describe that original, not this validation-Accuracy/refit variant.",
+  "variant_note": "This variant retains original refit and test-score generation; only classification threshold selection/reporting changes. See README.md and refit_verification.json.",
+  "source_directories_unchanged": true,
+  "path_adaptation": "Only PROJECT_ROOT in copied train.py/utils.py is adjusted to the shared workspace parent.",
+  "files": [
+    {
+      "dataset": 1,
+      "source": "GTCC_MDA_dataset1\\layers.py",
+      "source_sha256": "497d29f5518b8abf846737903774922e7ac672d5c84b2417cf906b4b5236c913",
+      "copy": "models\\dataset1\\layers.py",
+      "copy_sha256": "497d29f5518b8abf846737903774922e7ac672d5c84b2417cf906b4b5236c913",
+      "project_root_adapted": false
+    },
+    {
+      "dataset": 1,
+      "source": "GTCC_MDA_dataset1\\metric.py",
+      "source_sha256": "e439a2f2d8efff41ffb65eea5428748249d8366cdb8a43a1a60ca854411c23f3",
+      "copy": "models\\dataset1\\metric.py",
+      "copy_sha256": "e439a2f2d8efff41ffb65eea5428748249d8366cdb8a43a1a60ca854411c23f3",
+      "project_root_adapted": false
+    },
+    {
+      "dataset": 1,
+      "source": "GTCC_MDA_dataset1\\model.py",
+      "source_sha256": "cd8d2e582ce71c848cab9f3fbcc9cf68252844bda263e377172dabfa70949ea8",
+      "copy": "models\\dataset1\\model.py",
+      "copy_sha256": "cd8d2e582ce71c848cab9f3fbcc9cf68252844bda263e377172dabfa70949ea8",
+      "project_root_adapted": false
+    },
+    {
+      "dataset": 1,
+      "source": "GTCC_MDA_dataset1\\similarity_compute_data1.py",
+      "source_sha256": "e9bcfef49ac35406ecb6812b8d23bb99db4d3efaa8c10d604afb103d95191827",
+      "copy": "models\\dataset1\\similarity_compute_data1.py",
+      "copy_sha256": "e9bcfef49ac35406ecb6812b8d23bb99db4d3efaa8c10d604afb103d95191827",
+      "project_root_adapted": false
+    },
+    {
+      "dataset": 1,
+      "source": "GTCC_MDA_dataset1\\snf_similarity_network.py",
+      "source_sha256": "dda8ac8f00688cb9e9b3e2bd0046f7b723b46748d54114b007daf1c352277300",
+      "copy": "models\\dataset1\\snf_similarity_network.py",
+      "copy_sha256": "dda8ac8f00688cb9e9b3e2bd0046f7b723b46748d54114b007daf1c352277300",
+      "project_root_adapted": false
+    },
+    {
+      "dataset": 1,
+      "source": "GTCC_MDA_dataset1\\train.py",
+      "source_sha256": "3aadc5c92e4689a7242c288b46ba46ae36d51125f05f6435202e818997012c21",
+      "copy": "models\\dataset1\\train.py",
+      "copy_sha256": "ff38c97dc13c2bfdbcb987c77159d2f63994ef8e99caea62aac96fb17cc252b5",
+      "project_root_adapted": true
+    },
+    {
+      "dataset": 1,
+      "source": "GTCC_MDA_dataset1\\utils.py",
+      "source_sha256": "05031f266504c555fee52ad11f78eccdc35b90d3086238cbeb534a36a18c529f",
+      "copy": "models\\dataset1\\utils.py",
+      "copy_sha256": "510b5bf9ba4855de198c966c7040ed34a9cddce6ead64209d9d97755068992f9",
+      "project_root_adapted": true
+    },
+    {
+      "dataset": 2,
+      "source": "GTCC_MDA_dataset2\\layers.py",
+      "source_sha256": "497d29f5518b8abf846737903774922e7ac672d5c84b2417cf906b4b5236c913",
+      "copy": "models\\dataset2\\layers.py",
+      "copy_sha256": "497d29f5518b8abf846737903774922e7ac672d5c84b2417cf906b4b5236c913",
+      "project_root_adapted": false
+    },
+    {
+      "dataset": 2,
+      "source": "GTCC_MDA_dataset2\\metric.py",
+      "source_sha256": "e439a2f2d8efff41ffb65eea5428748249d8366cdb8a43a1a60ca854411c23f3",
+      "copy": "models\\dataset2\\metric.py",
+      "copy_sha256": "e439a2f2d8efff41ffb65eea5428748249d8366cdb8a43a1a60ca854411c23f3",
+      "project_root_adapted": false
+    },
+    {
+      "dataset": 2,
+      "source": "GTCC_MDA_dataset2\\model.py",
+      "source_sha256": "cd8d2e582ce71c848cab9f3fbcc9cf68252844bda263e377172dabfa70949ea8",
+      "copy": "models\\dataset2\\model.py",
+      "copy_sha256": "cd8d2e582ce71c848cab9f3fbcc9cf68252844bda263e377172dabfa70949ea8",
+      "project_root_adapted": false
+    },
+    {
+      "dataset": 2,
+      "source": "GTCC_MDA_dataset2\\similarity_compute_data1.py",
+      "source_sha256": "e9bcfef49ac35406ecb6812b8d23bb99db4d3efaa8c10d604afb103d95191827",
+      "copy": "models\\dataset2\\similarity_compute_data1.py",
+      "copy_sha256": "e9bcfef49ac35406ecb6812b8d23bb99db4d3efaa8c10d604afb103d95191827",
+      "project_root_adapted": false
+    },
+    {
+      "dataset": 2,
+      "source": "GTCC_MDA_dataset2\\snf_similarity_network.py",
+      "source_sha256": "dda8ac8f00688cb9e9b3e2bd0046f7b723b46748d54114b007daf1c352277300",
+      "copy": "models\\dataset2\\snf_similarity_network.py",
+      "copy_sha256": "dda8ac8f00688cb9e9b3e2bd0046f7b723b46748d54114b007daf1c352277300",
+      "project_root_adapted": false
+    },
+    {
+      "dataset": 2,
+      "source": "GTCC_MDA_dataset2\\train.py",
+      "source_sha256": "820aed7f3751477ce7aec4983ff405d569f07e3cf00fb6fb2aa1e0a0c9d1db2c",
+      "copy": "models\\dataset2\\train.py",
+      "copy_sha256": "fa6f28c4801112d9fdb96fa02e8d311dec3907dabd031b956937ffb747a2e140",
+      "project_root_adapted": true
+    },
+    {
+      "dataset": 2,
+      "source": "GTCC_MDA_dataset2\\utils.py",
+      "source_sha256": "05031f266504c555fee52ad11f78eccdc35b90d3086238cbeb534a36a18c529f",
+      "copy": "models\\dataset2\\utils.py",
+      "copy_sha256": "510b5bf9ba4855de198c966c7040ed34a9cddce6ead64209d9d97755068992f9",
+      "project_root_adapted": true
+    },
+    {
+      "dataset": 3,
+      "source": "GTCC_MDA_dataset3\\layers.py",
+      "source_sha256": "497d29f5518b8abf846737903774922e7ac672d5c84b2417cf906b4b5236c913",
+      "copy": "models\\dataset3\\layers.py",
+      "copy_sha256": "497d29f5518b8abf846737903774922e7ac672d5c84b2417cf906b4b5236c913",
+      "project_root_adapted": false
+    },
+    {
+      "dataset": 3,
+      "source": "GTCC_MDA_dataset3\\metric.py",
+      "source_sha256": "e439a2f2d8efff41ffb65eea5428748249d8366cdb8a43a1a60ca854411c23f3",
+      "copy": "models\\dataset3\\metric.py",
+      "copy_sha256": "e439a2f2d8efff41ffb65eea5428748249d8366cdb8a43a1a60ca854411c23f3",
+      "project_root_adapted": false
+    },
+    {
+      "dataset": 3,
+      "source": "GTCC_MDA_dataset3\\model.py",
+      "source_sha256": "cd8d2e582ce71c848cab9f3fbcc9cf68252844bda263e377172dabfa70949ea8",
+      "copy": "models\\dataset3\\model.py",
+      "copy_sha256": "cd8d2e582ce71c848cab9f3fbcc9cf68252844bda263e377172dabfa70949ea8",
+      "project_root_adapted": false
+    },
+    {
+      "dataset": 3,
+      "source": "GTCC_MDA_dataset3\\similarity_compute_data1.py",
+      "source_sha256": "e9bcfef49ac35406ecb6812b8d23bb99db4d3efaa8c10d604afb103d95191827",
+      "copy": "models\\dataset3\\similarity_compute_data1.py",
+      "copy_sha256": "e9bcfef49ac35406ecb6812b8d23bb99db4d3efaa8c10d604afb103d95191827",
+      "project_root_adapted": false
+    },
+    {
+      "dataset": 3,
+      "source": "GTCC_MDA_dataset3\\snf_similarity_network.py",
+      "source_sha256": "dda8ac8f00688cb9e9b3e2bd0046f7b723b46748d54114b007daf1c352277300",
+      "copy": "models\\dataset3\\snf_similarity_network.py",
+      "copy_sha256": "dda8ac8f00688cb9e9b3e2bd0046f7b723b46748d54114b007daf1c352277300",
+      "project_root_adapted": false
+    },
+    {
+      "dataset": 3,
+      "source": "GTCC_MDA_dataset3\\train.py",
+      "source_sha256": "38697047cfa003e75d79b83c43a52a248d5d818876157353d1b1de832a3aa3ec",
+      "copy": "models\\dataset3\\train.py",
+      "copy_sha256": "46e6ec7d3938c47c9378419a4a7e22150b3a5e5b0e5058d729f7b55af2090734",
+      "project_root_adapted": true
+    },
+    {
+      "dataset": 3,
+      "source": "GTCC_MDA_dataset3\\utils.py",
+      "source_sha256": "05031f266504c555fee52ad11f78eccdc35b90d3086238cbeb534a36a18c529f",
+      "copy": "models\\dataset3\\utils.py",
+      "copy_sha256": "510b5bf9ba4855de198c966c7040ed34a9cddce6ead64209d9d97755068992f9",
+      "project_root_adapted": true
+    }
+  ]
+}

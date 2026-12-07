@@ -1,7 +1,7 @@
 @echo off
 setlocal
-if defined GTCC_MDA_PYTHON (
-    "%GTCC_MDA_PYTHON%" -B -u "%~dp0run_experiments.py" %*
+if exist "D:\Anaconda\envs\pytorch\python.exe" (
+    "D:\Anaconda\envs\pytorch\python.exe" -B -u "%~dp0run_experiments.py" %*
 ) else (
     python -B -u "%~dp0run_experiments.py" %*
 )

@@ -1,19 +1,19 @@
-D:\Anaconda\envs\pytorch\python.exe -B -u E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed\plot_mean_roc_pr.py --results-dir E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed\results --plot-data-dir E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed\results\plot_data --datasets 1 2 3
-Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed\results\mean_curves\dataset1_mean_roc.csv
-Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed\results\mean_curves\dataset1_mean_pr.csv
-Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed\results\mean_curves\dataset1_mean_roc_pr.png
-Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed\results\mean_curves\dataset1_mean_roc_pr.pdf
-Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed\results\mean_curves\dataset1_mean_roc_pr.svg
-Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed\results\mean_curves\dataset2_mean_roc.csv
-Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed\results\mean_curves\dataset2_mean_pr.csv
-Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed\results\mean_curves\dataset2_mean_roc_pr.png
-Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed\results\mean_curves\dataset2_mean_roc_pr.pdf
-Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed\results\mean_curves\dataset2_mean_roc_pr.svg
-Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed\results\mean_curves\dataset3_mean_roc.csv
-Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed\results\mean_curves\dataset3_mean_pr.csv
-Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed\results\mean_curves\dataset3_mean_roc_pr.png
-Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed\results\mean_curves\dataset3_mean_roc_pr.pdf
-Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed\results\mean_curves\dataset3_mean_roc_pr.svg
-Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed\results\mean_curves\mean_roc_curves.csv
-Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed\results\mean_curves\mean_pr_curves.csv
+D:\Anaconda\envs\pytorch\python.exe -B -u E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\plot_mean_roc_pr.py --results-dir E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\results --plot-data-dir E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\results\plot_data --datasets 1 2 3
+Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\results\mean_curves\dataset1_mean_roc.csv
+Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\results\mean_curves\dataset1_mean_pr.csv
+Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\results\mean_curves\dataset1_mean_roc_pr.png
+Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\results\mean_curves\dataset1_mean_roc_pr.pdf
+Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\results\mean_curves\dataset1_mean_roc_pr.svg
+Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\results\mean_curves\dataset2_mean_roc.csv
+Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\results\mean_curves\dataset2_mean_pr.csv
+Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\results\mean_curves\dataset2_mean_roc_pr.png
+Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\results\mean_curves\dataset2_mean_roc_pr.pdf
+Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\results\mean_curves\dataset2_mean_roc_pr.svg
+Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\results\mean_curves\dataset3_mean_roc.csv
+Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\results\mean_curves\dataset3_mean_pr.csv
+Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\results\mean_curves\dataset3_mean_roc_pr.png
+Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\results\mean_curves\dataset3_mean_roc_pr.pdf
+Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\results\mean_curves\dataset3_mean_roc_pr.svg
+Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\results\mean_curves\mean_roc_curves.csv
+Saved: E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\results\mean_curves\mean_pr_curves.csv
 Mean curves exported for all selected datasets. No training was run.

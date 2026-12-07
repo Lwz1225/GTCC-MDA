@@ -1,9 +1,9 @@
 {
   "seed": 3407,
   "dataset_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\Dataset1",
-  "result_root": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1",
-  "result_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\seed_3407",
-  "seed_summary_file": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\seed_3407.txt",
+  "result_root": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1",
+  "result_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1\\seed_3407",
+  "seed_summary_file": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1\\seed_3407.txt",
   "parameters": {
     "seed": 3407,
     "epochs": 1000,
@@ -40,10 +40,20 @@
     "k_folds": 5,
     "inner_val_ratio": 0.2,
     "dataset_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\Dataset1",
-    "result_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1",
-    "preprocess_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\preprocessed\\dataset1",
+    "result_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1",
+    "preprocess_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\preprocessed\\dataset1",
     "snf_k": 20,
     "snf_iterations": 10,
     "graph_k": 30
+  },
+  "evaluation_protocol": {
+    "model_selection": "original_inner_validation_AUPR_then_AUC",
+    "model_refit": true,
+    "threshold_selection": "best_inner_model_validation_Accuracy",
+    "threshold_transfer": "frozen_inner_threshold_applied_to_refitted_model",
+    "threshold_candidates": "original_unique_score_rank_grid",
+    "threshold_ties": "smallest_candidate",
+    "positive_rule": "score >= threshold",
+    "test_threshold_optimization": false
   }
 }

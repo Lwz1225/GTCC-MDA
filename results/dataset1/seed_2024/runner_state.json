@@ -1,38 +1,39 @@
 {
-  "owner": "GTCC_MDA_Multi_Seed",
+  "owner": "GTCC_MDA_Multi_Seed_Val_Accuracy_Refit",
   "schema_version": 1,
   "status": "completed",
   "dataset": 1,
   "seed": 2024,
-  "runner_pid": 38032,
-  "attempt": 2,
-  "started": "2026-11-01T18:54:02+08:00",
+  "runner_pid": 37496,
+  "attempt": 3,
+  "started": "2026-12-02T21:34:28+08:00",
   "command": [
     "D:\\Anaconda\\envs\\pytorch\\python.exe",
     "-B",
     "-u",
-    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\models\\dataset1\\train.py",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\models\\dataset1\\train.py",
     "--seed",
     "2024",
     "--dataset_dir",
     "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\Dataset1",
     "--result_dir",
-    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1",
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1",
     "--preprocess_dir",
-    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\preprocessed\\dataset1"
+    "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\preprocessed\\dataset1"
   ],
-  "signature_sha256": "5c649a5e196f2b8b064be6dacd304d7c8868fea91abf9dfcfb46ba6ef6455f1b",
+  "signature_sha256": "8a527fa441c774fc6c6195ec43395883db1c30313f6a93882dba280fe0f0398b",
   "signature": {
     "dataset": 1,
     "seed": 2024,
     "source_sha256": {
-      "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\models\\dataset1\\layers.py": "497d29f5518b8abf846737903774922e7ac672d5c84b2417cf906b4b5236c913",
-      "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\models\\dataset1\\metric.py": "e439a2f2d8efff41ffb65eea5428748249d8366cdb8a43a1a60ca854411c23f3",
-      "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\models\\dataset1\\model.py": "cd8d2e582ce71c848cab9f3fbcc9cf68252844bda263e377172dabfa70949ea8",
-      "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\models\\dataset1\\similarity_compute_data1.py": "e9bcfef49ac35406ecb6812b8d23bb99db4d3efaa8c10d604afb103d95191827",
-      "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\models\\dataset1\\snf_similarity_network.py": "dda8ac8f00688cb9e9b3e2bd0046f7b723b46748d54114b007daf1c352277300",
-      "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\models\\dataset1\\train.py": "ff38c97dc13c2bfdbcb987c77159d2f63994ef8e99caea62aac96fb17cc252b5",
-      "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\models\\dataset1\\utils.py": "510b5bf9ba4855de198c966c7040ed34a9cddce6ead64209d9d97755068992f9"
+      "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\models\\dataset1\\layers.py": "497d29f5518b8abf846737903774922e7ac672d5c84b2417cf906b4b5236c913",
+      "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\models\\dataset1\\metric.py": "e439a2f2d8efff41ffb65eea5428748249d8366cdb8a43a1a60ca854411c23f3",
+      "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\models\\dataset1\\model.py": "cd8d2e582ce71c848cab9f3fbcc9cf68252844bda263e377172dabfa70949ea8",
+      "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\models\\dataset1\\similarity_compute_data1.py": "e9bcfef49ac35406ecb6812b8d23bb99db4d3efaa8c10d604afb103d95191827",
+      "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\models\\dataset1\\snf_similarity_network.py": "dda8ac8f00688cb9e9b3e2bd0046f7b723b46748d54114b007daf1c352277300",
+      "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\models\\dataset1\\threshold_metrics.py": "3a60e47bd93356c027a3169a82bd27ace00b0d02d36ec134867dcc78da8cb68f",
+      "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\models\\dataset1\\train.py": "e80f408a127bf5edeeb64665fad3dfcf7fa73ac23999c409d0770e76067de491",
+      "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\models\\dataset1\\utils.py": "510b5bf9ba4855de198c966c7040ed34a9cddce6ead64209d9d97755068992f9"
     },
     "input_sha256": {
       "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\Dataset1\\association_matrix.csv": "fb0684b4672da77d98fb1cca42dd51102158c5bec8cd57784673bf3fa4b81aa9",
@@ -48,8 +49,8 @@
       "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\Dataset1\\Metabolite_SNF_Similarity.csv": "70148b2d587504343f99837063f8a24d802dc49de458a46807ae3d206f4a4235"
     },
     "train_args": [],
-    "result_parent": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1",
-    "preprocess_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\preprocessed\\dataset1",
+    "result_parent": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1",
+    "preprocess_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\preprocessed\\dataset1",
     "python_executable": "D:\\Anaconda\\envs\\pytorch\\python.exe",
     "python_version": "3.13.14 | packaged by Anaconda, Inc. | (main, Jun 17 2026, 20:04:52) [MSC v.1942 64 bit (AMD64)]",
     "package_versions": {
@@ -72,14 +73,14 @@
   },
   "output_policy": "overwrite",
   "return_code": 0,
-  "elapsed_seconds": 1007.6480931999977,
-  "child_pid": 22088,
-  "updated": "2026-11-01T19:10:50+08:00",
-  "finished": "2026-11-01T19:10:50+08:00",
+  "elapsed_seconds": 1595.3349909000099,
+  "child_pid": 45188,
+  "updated": "2026-12-02T22:01:03+08:00",
+  "finished": "2026-12-02T22:01:03+08:00",
   "artifacts": {
     "dataset1/seed_2024/metrics.csv": {
-      "size_bytes": 570,
-      "sha256": "9df7147598c2bdf0a55f1c03fd3badb2c854bba982f76d8f6eba7ece18721857"
+      "size_bytes": 571,
+      "sha256": "9391bb95c9d5787de579a490b8605bf9a42d7f905ff9006f1cc86bb1931b5c19"
     },
     "dataset1/seed_2024/recalls_1.csv": {
       "size_bytes": 80976,
@@ -106,8 +107,8 @@
       "sha256": "de4584c6192537206bffd5588be2b9ecdce3f0c9831a565ad9284f2a4912822b"
     },
     "dataset1/seed_2024/branch_contributions.csv": {
-      "size_bytes": 435467,
-      "sha256": "d894c4a2e80ae1df61e26d68438e66d1ecae97fe4d4980b7ff9c2e0276103966"
+      "size_bytes": 625717,
+      "sha256": "309825254adf4c13dcfa475f77326358b3ae660e0861753656a2ae47efd0a7b0"
     },
     "dataset1/seed_2024/fusion_weights.png": {
       "size_bytes": 53215,
@@ -115,23 +116,31 @@
     },
     "dataset1/seed_2024/fusion_weights.pdf": {
       "size_bytes": 14793,
-      "sha256": "4bde34ebed9788e002af742e599510cd3a0f48f3036eae92d636159fe2369fe2"
+      "sha256": "77ca7a5366ad44dd2f256b5982c8ae4c9eddd682a70e7b786faff5732d69858b"
     },
     "dataset1/seed_2024/test_auc.pdf": {
       "size_bytes": 20998,
-      "sha256": "16297177f1901d897a2e77dc77da6c611e0ff25ec2caada15705f0e251a19013"
+      "sha256": "3fb74c54461db6e4295396c6caaf806ac8c58ebe1670b48bfd227dc38b1cb40e"
     },
     "dataset1/seed_2024/test_prc.pdf": {
       "size_bytes": 23497,
-      "sha256": "6621d3049dfc2ea79232d1a6143143f21437af8ee0bbca8e7a36da2317ffc533"
+      "sha256": "e05719db4e4f9497dec92554ad71a531a4508dac4fc67238949a2bb79567bb45"
     },
     "dataset1/seed_2024/experiment_config.json": {
-      "size_bytes": 1761,
-      "sha256": "5122ccef8c4d2818a61de1475e4f3ac9378d868de4d91a0873d8b0d8237be122"
+      "size_bytes": 2325,
+      "sha256": "46a51ba9b587f5791ca42182b7dbbad13c67b2857114f6f09d248a4232a57c28"
+    },
+    "dataset1/seed_2024/classification_thresholds.csv": {
+      "size_bytes": 1298,
+      "sha256": "6b5587ae248d4e2fec49100d5e0a45c4883d28c940bf0d8b2320aa8ef7d1656a"
+    },
+    "dataset1/seed_2024/validation_predictions.csv": {
+      "size_bytes": 202497,
+      "sha256": "a47c32746b83e109eb7943caee5e77960fd7f382af3dbdd9e14e91be4ea9d17a"
     },
     "dataset1/seed_2024.txt": {
-      "size_bytes": 2404,
-      "sha256": "316c9414de0111120f6948153333e770224917de6cf299484b42bd3b69d77aa3"
+      "size_bytes": 2688,
+      "sha256": "ec64ca54c895a68381c9a70f03a8cca706c60406e4d2ef12958ae103866777af"
     }
   }
 }

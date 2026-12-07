@@ -1,6 +1,8 @@
 seed=42
 dataset_dir=E:\论文投稿\第六篇\graphormer-NAG-server-data1\Dataset1
-args Namespace(seed=42, epochs=1000, lr=None, weight_decay=0.0005, dropout=0.2, attention_dropout=0.2, tot_updates=1000, warmup_updates=50, warmup_ratio=0.05, peak_lr=0.001, end_lr=0.0001, lr_power=1.0, min_delta=0.0001, metric_threshold_steps=1000, pe_dim=15, hops=1, graphformer_layers=1, n_heads=8, node_input=64, node_hidden=128, node_output=64, ffn_dim=256, GCNII_layers=20, gcn_hidden=64, gcnii_alpha=0.1, gcnii_theta=1.0, contrast_weight=0.5, contrast_temperature=0.2, contrast_balance=0.5, contrast_dim=64, aux_weight=0.7, decoder_hidden=128, k_folds=5, inner_val_ratio=0.2, dataset_dir=WindowsPath('E:/论文投稿/第六篇/graphormer-NAG-server-data1/Dataset1'), result_dir=WindowsPath('E:/论文投稿/第六篇/graphormer-NAG-server-data1/GTCC_MDA_Multi_Seed/results/dataset1'), preprocess_dir=WindowsPath('E:/论文投稿/第六篇/graphormer-NAG-server-data1/GTCC_MDA_Multi_Seed/preprocessed/dataset1'), snf_k=20, snf_iterations=10, graph_k=30)
+args Namespace(seed=42, epochs=1000, lr=None, weight_decay=0.0005, dropout=0.2, attention_dropout=0.2, tot_updates=1000, warmup_updates=50, warmup_ratio=0.05, peak_lr=0.001, end_lr=0.0001, lr_power=1.0, min_delta=0.0001, metric_threshold_steps=1000, pe_dim=15, hops=1, graphformer_layers=1, n_heads=8, node_input=64, node_hidden=128, node_output=64, ffn_dim=256, GCNII_layers=20, gcn_hidden=64, gcnii_alpha=0.1, gcnii_theta=1.0, contrast_weight=0.5, contrast_temperature=0.2, contrast_balance=0.5, contrast_dim=64, aux_weight=0.7, decoder_hidden=128, k_folds=5, inner_val_ratio=0.2, dataset_dir=WindowsPath('E:/论文投稿/第六篇/graphormer-NAG-server-data1/Dataset1'), result_dir=WindowsPath('E:/论文投稿/第六篇/graphormer-NAG-server-data1/GTCC_MDA_Multi_Seed_Val_Accuracy_Refit/results/dataset1'), preprocess_dir=WindowsPath('E:/论文投稿/第六篇/graphormer-NAG-server-data1/GTCC_MDA_Multi_Seed_Val_Accuracy_Refit/preprocessed/dataset1'), snf_k=20, snf_iterations=10, graph_k=30)
+Protocol: original full outer-training refit retained; threshold selected on best inner-model validation predictions.
+Frozen validation threshold transferred to refitted model; see classification_thresholds.csv and validation_predictions.csv.
 ## Inner-validation model selection (not outer-test performance)
 Fold 1: Best epoch 598, Inner Val AUC: 0.9605, Inner Val PRC: 0.9588
 Fold 2: Best epoch 625, Inner Val AUC: 0.9433, Inner Val PRC: 0.9493
@@ -14,15 +16,15 @@ Best epoch mean: 676.8000, standard deviation: 197.7528
 Inner Val AUC mean: 0.9502, standard deviation: 0.0090
 Inner Val PRC mean: 0.9542, standard deviation: 0.0079
 ## Outer-test performance (final reporting only)
-Acc [0.908, 0.8977, 0.9136, 0.9227, 0.9054]
-Pre [0.9305, 0.8739, 0.9009, 0.9408, 0.9091]
-Recall [0.8818, 0.9295, 0.9295, 0.9023, 0.9009]
-F1 [0.9055, 0.9009, 0.915, 0.9211, 0.905]
+Acc [0.8977, 0.8955, 0.9114, 0.917, 0.893]
+Pre [0.9032, 0.8867, 0.9058, 0.9124, 0.8705]
+Recall [0.8909, 0.9068, 0.9182, 0.9227, 0.9234]
+F1 [0.897, 0.8966, 0.912, 0.9175, 0.8962]
 Auc [0.9587, 0.9587, 0.9678, 0.9718, 0.9613]
 Prc [0.965, 0.9596, 0.9668, 0.9733, 0.9631]
 AUC mean: 0.9637, standard deviation: 0.0053
-Accuracy mean: 0.9095, standard deviation: 0.0084
-Precision mean: 0.9110, standard deviation: 0.0235
-Recall mean: 0.9088, standard deviation: 0.0184
-F1-score mean: 0.9095, standard deviation: 0.0074
+Accuracy mean: 0.9029, standard deviation: 0.0095
+Precision mean: 0.8957, standard deviation: 0.0152
+Recall mean: 0.9124, standard deviation: 0.0123
+F1-score mean: 0.9039, standard deviation: 0.0091
 PRC mean: 0.9656, standard deviation: 0.0045

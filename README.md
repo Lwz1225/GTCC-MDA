@@ -1,194 +1,76 @@
-# GTCC-MDA
+# GTCC-MDA：保留原版重训，验证集 Accuracy 选阈值
 
-**GTCC-MDA: A GNN–graph Transformer collaborative contrastive learning framework for metabolite–drug association prediction**
+本版本以 GTCC_MDA_Multi_Seed_Val_F1_Refit 为基础，独立目录名为 GTCC_MDA_Multi_Seed_Val_Accuracy_Refit。
+不使用此前取消重训的版本。原模型、损失、数据划分、默认参数和随机数调用保留，
+完整外层训练集上的重训与测试分数生成代码保留。仅修改最终分类阈值来源与分类指标计算，
+并增加阈值审计输出。
 
-GTCC-MDA uses two graph views to represent complementary relationships. A local GCNII branch encodes metabolite and drug similarity networks constructed through molecular-fingerprint/GIP fusion and weighted mutual-KNN selection. A global graph Transformer branch encodes Laplacian positional information and multi-hop contexts from the metabolite–drug association graph. Bidirectional multi-positive contrastive learning coordinates the projected representations, while branch-specific decoders and learnable late fusion combine their predictions.
+## 运行
 
-![Overview of the GTCC-MDA framework](assets/gtcc-mda-framework.png)
+双击本目录 run_all.bat，默认使用原实验的 D:\Anaconda\envs\pytorch\python.exe，
+运行三个数据集、42/2024/3407三个种子、每个种子五折。也可在 PowerShell 运行：
 
-**Figure 1. Overview of GTCC-MDA for metabolite–drug association prediction.** (A) Data collection, molecular features, and similarity-network construction. (B) Local structural encoding with GCNII. (C) Global association-context encoding with a graph Transformer. (D) Local–global collaborative contrastive learning, branch-specific prediction, and learnable late fusion. [Download the original PDF](assets/gtcc-mda-framework.pdf).
+~~~powershell
+& 'D:\Anaconda\envs\pytorch\python.exe' -B -u 'E:\论文投稿\第六篇\graphormer-NAG-server-data1\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\run_experiments.py'
+~~~
 
-Self-contained code and prepared inputs for GTCC-MDA metabolite–drug association prediction. The default experiment runs five-fold cross-validation on three datasets with random seeds **42, 2024, and 3407**. It saves each run separately, aggregates the seed-level results, and draws mean ROC and precision–recall curves.
+数据仍读取上一级的 Dataset1/2/3；本版本的结果写入本目录 results，
+预处理缓存写入本目录 preprocessed。默认重新生成所选实验的结果；
+--dry-run 仅查看计划，--resume 续跑配置一致的未完成批次。
+若在IDE中启动，请将解释器设为原实验的PyTorch环境。
 
-## Repository structure
+## 阈值规则
 
-```text
-.
-├── assets/                  # Framework image and original PDF
-├── dataset/
-│   ├── dataset1/
-│   ├── dataset2/
-│   └── dataset3/
-├── models/
-│   ├── dataset1/
-│   ├── dataset2/
-│   └── dataset3/
-├── preprocessed/
-├── results/
-├── run_experiments.py
-├── result_aggregation.py
-├── plot_mean_roc_pr.py
-├── run_all.bat
-└── requirements.txt
-```
+1. 原版内层训练流程不变，仍按验证AUPR选择轮数，min_delta范围内按AUC比较。
+2. 在最佳轮数更新时，仅复制当时的验证预测分数和标签，不额外调用模型，
+   不创建新模型，不改变随机数状态。
+3. 内层训练结束后，仅根据保存的验证预测选择最大 Accuracy 阈值。
+   候选仍为唯一分数升序排列后的 floor(U*j/steps) 位置，
+   j=1..steps-1，默认steps=1000，共999个候选位置，可能重复；
+   完全并列时选最小候选。按 score >= threshold 判正类。
+4. 保留原版：从保存的原始初始化，在完整外层训练集上重新训练选定轮数，
+   用原版的图输入和负采样过程产生外层测试分数。
+5. 将第3步的阈值冻结并迁移到重训模型的测试分数上，计算
+   Accuracy、Precision、Recall、F1。测试标签只用于最终指标计算，不参与选阈值。
+6. ROC-AUC/AUPR的计算原样保留，AUPR仍为PR曲线梯形积分。
 
-Each model directory contains its training entry point, model, layers, metrics, utilities, and the SNF/weighted mutual-KNN implementation. Data and output paths are resolved relative to this repository.
+阈值来自内层模型，应用于重训模型，二者分数尺度可能不同，应在方法部分如实说明。
+不得在重训后使用已纳入训练的原验证样本重新优化阈值，
+也不得根据测试集指标调整阈值。
 
-## Environment
+## 对照与输出
 
-The development environment uses Python **3.13.14**. The recorded package versions are listed in `requirements.txt`; its PyTorch version was used with the **2.12.1+cu130** build. Select a PyTorch build compatible with your hardware and environment when setting up GPU execution. The code selects CUDA when available and otherwise uses the CPU.
+同环境、同数据、同缓存、同训练轨迹下，测试连续分数应与原版一致，
+因此AUC/AUPR不因阈值修正而变化。跨库版本、硬件或非确定性计算不保证完全相同。
+正式实验需使用原版相同的运行环境。
 
-Install dependencies in an activated Python environment:
+原版既有结果完整保存在 baseline_results，仅供参考；
+其配置路径是原版的历史记录，不作为新版已完成结果使用。
+原版预处理缓存被独立复制到 preprocessed，以复用同一批折级网络。
+README_original.md与source_manifest.json记录原版说明与历史来源，
+其中旧阈值协议不适用于本版本。
 
-```bash
-python -m pip install -r requirements.txt
-```
+本版本每个 results/datasetN/seed_SEED 新增：
 
-Precomputed Mol2vec features are included. The original Excel workbooks and the complete archived `preprocessed` and `results` directories are also retained for inspection. Training uses the prepared CSV inputs and does not require RDKit or a Mol2vec training model.
+- classification_thresholds.csv：每折阈值、来源、最佳轮数、验证指标和迁移说明。
+- validation_predictions.csv：最佳内层模型的验证标签、分数和样本索引。
+- branch_contributions.csv：保留原版所有列，新增threshold、prediction及
+  probability_full_precision，后者精确导出原float32分数供复核。
+- experiment_config.json：新增evaluation_protocol，明确保留重训且不使用测试集优化阈值。
 
-## Prepared datasets
+原版种子摘要、六项指标汇总与ROC/PR绘图继续保留。
 
-| Dataset | Source | Metabolites | Drugs | Positive associations |
-| --- | --- | ---: | ---: | ---: |
-| 1 | DrugBank 6.0 | 415 | 649 | 2,204 |
-| 2 | HMDB 5.0 | 428 | 583 | 1,861 |
-| 3 | Deduplicated integration of Datasets 1 and 2 | 447 | 673 | 2,333 |
+## 验证
 
-Dataset 3 extends the coverage of the first two datasets; it is not an independent external dataset.
+运行 python -B test_refit_protocol.py 进行静态与阈值检查。
+添加 --smoke 将在合成小数据上分别运行原版与新版：
+检查三个数据集入口的测试分数、logits、最佳轮数、AUC/AUPR逐项完全一致，
+并验证新版阈值仅来自验证预测、四项分类指标使用冻结阈值。
+测试输出位于 verification，检查报告为 refit_verification.json；
+这些不是正式数据集的实验结果。
 
-Each `dataset/datasetN` directory contains exactly five runtime inputs:
+本版本的阈值优化目标为验证集 Accuracy，仅变更阈值选择及其测试分类指标。
+当多个候选阈值的 Accuracy 完全相同，采用最小候选阈值。
+单独最大化 Precision 或 Recall 可能形成退化的分类决策；对比时应同时查看四项分类指标。
 
-| File | Input |
-| --- | --- |
-| `association_matrix.csv` | Binary matrix with metabolite rows and drug columns |
-| `Drug_Fingerprint_sim.csv` | Drug molecular-fingerprint similarity matrix |
-| `Metabolite_Fingerprint_sim.csv` | Metabolite molecular-fingerprint similarity matrix |
-| `Drug_mol2vec.csv` | Prepared 300-dimensional drug features |
-| `Metabolite_mol2vec.csv` | Prepared 300-dimensional metabolite features |
-
-Keep the packaged entity order and CSV headers. GIP similarities and the local SNF/mutual-KNN networks are reconstructed from the associations visible at each training stage and cached automatically.
-
-The original workbooks are preserved under their original filenames:
-
-| Dataset directory | Original workbook |
-| --- | --- |
-| `dataset/dataset1` | `Drug-Metabolite.xlsx` |
-| `dataset/dataset2` | `HMDB_Drug-Metabolite.xlsx` |
-| `dataset/dataset3` | `Drug-Metabolite.xlsx` |
-
-## Included experiment archives
-
-The complete `preprocessed` directory contains 450 files: 180 NumPy arrays, 180 Excel network exports, and 90 metadata JSON files. They are organized by dataset, seed, fold, and the `inner_train` or `outer_train` stage. These files archive fold-specific graph inputs and cache signatures; they do not constitute complete positive/pseudo-negative pair-list exports. The complete `results` directory contains 185 files, including seed-level outputs, logs, summaries, and plotting inputs. These directories, their logs, and the original workbooks are not excluded by `.gitignore`.
-
-The archives were copied byte-for-byte from the original experiment directory. Historical configurations, source paths, and signatures are retained as recorded, rather than rewritten to describe a new run. Saved tables, figures, and CSV files can be inspected directly. Strict `--resume` and `--aggregate-only` checks may reject these historical signatures after relocating the project or changing its source files. These modes are intended for results generated with the matching checkout and runtime.
-
-## Run experiments
-
-Run commands from the repository root. First inspect the nine-run plan without training or creating output files:
-
-```bash
-git clone https://github.com/Lwz1225/GTCC-MDA.git
-cd GTCC-MDA
-python -B run_experiments.py --dry-run
-```
-
-Run all datasets and seeds:
-
-```bash
-python -B -u run_experiments.py
-```
-
-On Windows, `run_all.bat` uses `python` from the active environment. An optional `GTCC_MDA_PYTHON` environment variable can specify a different interpreter. In an IDE, select the appropriate Python environment and run `run_experiments.py`.
-
-Useful options:
-
-```bash
-# Select datasets; the default seeds remain 42, 2024, and 3407.
-python -B -u run_experiments.py --datasets 1 3
-
-# Skip completed runs only when source, data, arguments, and runtime signatures match.
-python -B -u run_experiments.py --resume
-
-# For matching completed runs: regenerate summaries and mean curves without training.
-python -B run_experiments.py --aggregate-only
-
-# Apply a common training override to every selected dataset and seed.
-python -B -u run_experiments.py --train-args --epochs 1000
-```
-
-Normal execution starts fresh and replaces the selected runs' generated results, including corresponding files in the included result archive. Use `--resume` explicitly to reuse matching completed runs; it restarts incomplete runs rather than restoring an interrupted epoch checkpoint. Results and preprocessing caches are created automatically when needed and are retained in this repository.
-
-## Main model parameters
-
-Training options are forwarded through `--train-args`. These are the packaged defaults; the launcher manages dataset paths, seeds, and the five-fold setting.
-
-| Option | Default |
-| --- | ---: |
-| `--epochs` | 1000 |
-| `--inner_val_ratio` | 0.2 |
-| `--peak_lr` / `--end_lr` | 0.001 / 0.0001 |
-| `--weight_decay` | 0.0005 |
-| `--dropout` / `--attention_dropout` | 0.2 / 0.2 |
-| `--node_input` / `--node_hidden` / `--node_output` | 64 / 128 / 64 |
-| `--GCNII_layers` / `--gcn_hidden` | 20 / 64 |
-| `--gcnii_alpha` / `--gcnii_theta` | 0.1 / 1.0 |
-| `--graphformer_layers` / `--n_heads` | 1 / 8 |
-| `--hops` / `--pe_dim` | 1 / 15 |
-| `--contrast_dim` / `--contrast_temperature` | 64 / 0.2 |
-| `--contrast_balance` / `--contrast_weight` | 0.5 / 0.5 |
-| `--aux_weight` / `--decoder_hidden` | 0.7 / 128 |
-
-## Included and generated outputs
-
-```text
-results/
-├── dataset1/
-│   ├── seed_42/
-│   ├── seed_2024/
-│   ├── seed_3407/
-│   ├── seed_42.txt
-│   ├── seed_2024.txt
-│   ├── seed_3407.txt
-│   └── mean_metrics.csv
-├── dataset2/
-├── dataset3/
-├── fold_metrics.csv
-├── seed_metrics.csv
-├── dataset_metrics.csv
-├── plot_metrics_long.csv
-├── all_results.txt
-├── plot_data/
-└── mean_curves/
-```
-
-Each seed directory contains its metrics, configuration, console log, ROC/PR coordinates, and branch-fusion analyses. Preprocessing caches are stored separately in `preprocessed/datasetN/split_seed_SEED/`.
-
-The default nine runs comprise 45 test-fold evaluations. Within-seed summaries use the mean and population SD of five fold scores (`ddof=0`). Across-seed summaries use the mean and sample SD of the three seed-level five-fold means (`ddof=1`). The 15 folds for a dataset are not treated as 15 independent repetitions.
-
-Validation AUPR, with AUC used for near ties, selects training epochs. Models are refitted on the combined training and validation associations. The preserved classification evaluator selects a threshold maximizing F1 on held-out labels; accuracy, precision, recall, and F1 follow that existing rule. AUC and AUPR are calculated from prediction scores.
-
-The archived ranking results below are the means and sample SDs of the three seed-level five-fold means, expressed as percentages. The underlying values are in `results/dataset_metrics.csv`.
-
-| Dataset | AUC (%) | AUPR (%) |
-| --- | ---: | ---: |
-| 1 | 96.17 ± 0.18 | 96.27 ± 0.25 |
-| 2 | 95.33 ± 0.22 | 95.33 ± 0.26 |
-| 3 | 95.97 ± 0.21 | 96.08 ± 0.13 |
-
-Per-seed `metrics.csv` files retain the original text-based format. The root-level `fold_metrics.csv`, `seed_metrics.csv`, and `dataset_metrics.csv` are structured CSV tables for analysis.
-
-After all requested runs complete, mean ROC/PR figures and two-column mean-curve CSV files are generated automatically under `results/mean_curves/`. Curves are averaged across folds within each seed and then across seeds. To redraw them from completed results:
-
-```bash
-python -B plot_mean_roc_pr.py
-```
-
-`datasetN_mean_roc.csv` contains `FPR,TPR`; `datasetN_mean_pr.csv` contains `Recall,Precision`. Their coordinates are already averaged and do not require another averaging step.
-
-## Citation
-
-If you use this implementation or its datasets, please cite the corresponding GTCC-MDA paper. Complete bibliographic information will be added after publication.
-
-## Contact
-
-Wenzhi Liu — [194202835@xbmu.edu.cn](mailto:194202835@xbmu.edu.cn)
+已执行的短训练对照不替代完整正式实验，正式实验由使用者运行。

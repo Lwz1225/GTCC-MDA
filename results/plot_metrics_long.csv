@@ -1,343 +1,343 @@
 ﻿dataset,seed,fold,split,metric,level,mean,sd,sd_ddof,n_units,unit_definition
-1,42,1,test,Accuracy,fold,0.908,,,1,one held-out fold
-1,42,1,test,Precision,fold,0.9305,,,1,one held-out fold
-1,42,1,test,Recall,fold,0.8818,,,1,one held-out fold
-1,42,1,test,F1,fold,0.9055,,,1,one held-out fold
+1,42,1,test,Accuracy,fold,0.8977,,,1,one held-out fold
+1,42,1,test,Precision,fold,0.9032,,,1,one held-out fold
+1,42,1,test,Recall,fold,0.8909,,,1,one held-out fold
+1,42,1,test,F1,fold,0.897,,,1,one held-out fold
 1,42,1,test,AUC,fold,0.9587,,,1,one held-out fold
 1,42,1,test,AUPR,fold,0.965,,,1,one held-out fold
-1,42,2,test,Accuracy,fold,0.8977,,,1,one held-out fold
-1,42,2,test,Precision,fold,0.8739,,,1,one held-out fold
-1,42,2,test,Recall,fold,0.9295,,,1,one held-out fold
-1,42,2,test,F1,fold,0.9009,,,1,one held-out fold
+1,42,2,test,Accuracy,fold,0.8955,,,1,one held-out fold
+1,42,2,test,Precision,fold,0.8867,,,1,one held-out fold
+1,42,2,test,Recall,fold,0.9068,,,1,one held-out fold
+1,42,2,test,F1,fold,0.8966,,,1,one held-out fold
 1,42,2,test,AUC,fold,0.9587,,,1,one held-out fold
 1,42,2,test,AUPR,fold,0.9596,,,1,one held-out fold
-1,42,3,test,Accuracy,fold,0.9136,,,1,one held-out fold
-1,42,3,test,Precision,fold,0.9009,,,1,one held-out fold
-1,42,3,test,Recall,fold,0.9295,,,1,one held-out fold
-1,42,3,test,F1,fold,0.915,,,1,one held-out fold
+1,42,3,test,Accuracy,fold,0.9114,,,1,one held-out fold
+1,42,3,test,Precision,fold,0.9058,,,1,one held-out fold
+1,42,3,test,Recall,fold,0.9182,,,1,one held-out fold
+1,42,3,test,F1,fold,0.912,,,1,one held-out fold
 1,42,3,test,AUC,fold,0.9678,,,1,one held-out fold
 1,42,3,test,AUPR,fold,0.9668,,,1,one held-out fold
-1,42,4,test,Accuracy,fold,0.9227,,,1,one held-out fold
-1,42,4,test,Precision,fold,0.9408,,,1,one held-out fold
-1,42,4,test,Recall,fold,0.9023,,,1,one held-out fold
-1,42,4,test,F1,fold,0.9211,,,1,one held-out fold
+1,42,4,test,Accuracy,fold,0.917,,,1,one held-out fold
+1,42,4,test,Precision,fold,0.9124,,,1,one held-out fold
+1,42,4,test,Recall,fold,0.9227,,,1,one held-out fold
+1,42,4,test,F1,fold,0.9175,,,1,one held-out fold
 1,42,4,test,AUC,fold,0.9718,,,1,one held-out fold
 1,42,4,test,AUPR,fold,0.9733,,,1,one held-out fold
-1,42,5,test,Accuracy,fold,0.9054,,,1,one held-out fold
-1,42,5,test,Precision,fold,0.9091,,,1,one held-out fold
-1,42,5,test,Recall,fold,0.9009,,,1,one held-out fold
-1,42,5,test,F1,fold,0.905,,,1,one held-out fold
+1,42,5,test,Accuracy,fold,0.893,,,1,one held-out fold
+1,42,5,test,Precision,fold,0.8705,,,1,one held-out fold
+1,42,5,test,Recall,fold,0.9234,,,1,one held-out fold
+1,42,5,test,F1,fold,0.8962,,,1,one held-out fold
 1,42,5,test,AUC,fold,0.9613,,,1,one held-out fold
 1,42,5,test,AUPR,fold,0.9631,,,1,one held-out fold
-1,42,,test,Accuracy,seed,0.90948,0.00835880374216308,0,5,five held-out folds within one seed
-1,42,,test,Precision,seed,0.91104,0.02345340913385513,0,5,five held-out folds within one seed
-1,42,,test,Recall,seed,0.9088,0.018388257122413737,0,5,five held-out folds within one seed
-1,42,,test,F1,seed,0.9095,0.007416468162137561,0,5,five held-out folds within one seed
+1,42,,test,Accuracy,seed,0.9029200000000001,0.00949597809601518,0,5,five held-out folds within one seed
+1,42,,test,Precision,seed,0.8957200000000001,0.015186757389251975,0,5,five held-out folds within one seed
+1,42,,test,Recall,seed,0.9124,0.012282833549307731,0,5,five held-out folds within one seed
+1,42,,test,F1,seed,0.90386,0.009063685784491876,0,5,five held-out folds within one seed
 1,42,,test,AUC,seed,0.96366,0.005256843159159302,0,5,five held-out folds within one seed
 1,42,,test,AUPR,seed,0.96556,0.004546031236144357,0,5,five held-out folds within one seed
-1,2024,1,test,Accuracy,fold,0.917,,,1,one held-out fold
-1,2024,1,test,Precision,fold,0.9069,,,1,one held-out fold
-1,2024,1,test,Recall,fold,0.9295,,,1,one held-out fold
-1,2024,1,test,F1,fold,0.9181,,,1,one held-out fold
+1,2024,1,test,Accuracy,fold,0.9136,,,1,one held-out fold
+1,2024,1,test,Precision,fold,0.8939,,,1,one held-out fold
+1,2024,1,test,Recall,fold,0.9386,,,1,one held-out fold
+1,2024,1,test,F1,fold,0.9157,,,1,one held-out fold
 1,2024,1,test,AUC,fold,0.9627,,,1,one held-out fold
 1,2024,1,test,AUPR,fold,0.9653,,,1,one held-out fold
-1,2024,2,test,Accuracy,fold,0.9091,,,1,one held-out fold
-1,2024,2,test,Precision,fold,0.9036,,,1,one held-out fold
-1,2024,2,test,Recall,fold,0.9159,,,1,one held-out fold
-1,2024,2,test,F1,fold,0.9097,,,1,one held-out fold
+1,2024,2,test,Accuracy,fold,0.9068,,,1,one held-out fold
+1,2024,2,test,Precision,fold,0.8978,,,1,one held-out fold
+1,2024,2,test,Recall,fold,0.9182,,,1,one held-out fold
+1,2024,2,test,F1,fold,0.9079,,,1,one held-out fold
 1,2024,2,test,AUC,fold,0.9635,,,1,one held-out fold
 1,2024,2,test,AUPR,fold,0.9617,,,1,one held-out fold
-1,2024,3,test,Accuracy,fold,0.9114,,,1,one held-out fold
-1,2024,3,test,Precision,fold,0.9114,,,1,one held-out fold
-1,2024,3,test,Recall,fold,0.9114,,,1,one held-out fold
-1,2024,3,test,F1,fold,0.9114,,,1,one held-out fold
+1,2024,3,test,Accuracy,fold,0.9023,,,1,one held-out fold
+1,2024,3,test,Precision,fold,0.8933,,,1,one held-out fold
+1,2024,3,test,Recall,fold,0.9136,,,1,one held-out fold
+1,2024,3,test,F1,fold,0.9034,,,1,one held-out fold
 1,2024,3,test,AUC,fold,0.9646,,,1,one held-out fold
 1,2024,3,test,AUPR,fold,0.968,,,1,one held-out fold
-1,2024,4,test,Accuracy,fold,0.9034,,,1,one held-out fold
-1,2024,4,test,Precision,fold,0.8737,,,1,one held-out fold
-1,2024,4,test,Recall,fold,0.9432,,,1,one held-out fold
-1,2024,4,test,F1,fold,0.9071,,,1,one held-out fold
+1,2024,4,test,Accuracy,fold,0.9011,,,1,one held-out fold
+1,2024,4,test,Precision,fold,0.8796,,,1,one held-out fold
+1,2024,4,test,Recall,fold,0.9295,,,1,one held-out fold
+1,2024,4,test,F1,fold,0.9039,,,1,one held-out fold
 1,2024,4,test,AUC,fold,0.9591,,,1,one held-out fold
 1,2024,4,test,AUPR,fold,0.9597,,,1,one held-out fold
-1,2024,5,test,Accuracy,fold,0.8975,,,1,one held-out fold
-1,2024,5,test,Precision,fold,0.9095,,,1,one held-out fold
-1,2024,5,test,Recall,fold,0.8829,,,1,one held-out fold
-1,2024,5,test,F1,fold,0.896,,,1,one held-out fold
+1,2024,5,test,Accuracy,fold,0.893,,,1,one held-out fold
+1,2024,5,test,Precision,fold,0.9087,,,1,one held-out fold
+1,2024,5,test,Recall,fold,0.8739,,,1,one held-out fold
+1,2024,5,test,F1,fold,0.8909,,,1,one held-out fold
 1,2024,5,test,AUC,fold,0.9508,,,1,one held-out fold
 1,2024,5,test,AUPR,fold,0.9499,,,1,one held-out fold
-1,2024,,test,Accuracy,seed,0.90768,0.006703252941669463,0,5,five held-out folds within one seed
-1,2024,,test,Precision,seed,0.90102,0.013908759829690049,0,5,five held-out folds within one seed
-1,2024,,test,Recall,seed,0.9165800000000001,0.020185083601511295,0,5,five held-out folds within one seed
-1,2024,,test,F1,seed,0.90846,0.007214041862922613,0,5,five held-out folds within one seed
+1,2024,,test,Accuracy,seed,0.90336,0.006786044503243393,0,5,five held-out folds within one seed
+1,2024,,test,Precision,seed,0.89466,0.009340364018602245,0,5,five held-out folds within one seed
+1,2024,,test,Recall,seed,0.91476,0.02221860481668459,0,5,five held-out folds within one seed
+1,2024,,test,F1,seed,0.90436,0.008042785587096037,0,5,five held-out folds within one seed
 1,2024,,test,AUC,seed,0.96014,0.005020995917146334,0,5,five held-out folds within one seed
 1,2024,,test,AUPR,seed,0.96092,0.0062104428183504074,0,5,five held-out folds within one seed
-1,3407,1,test,Accuracy,fold,0.9193,,,1,one held-out fold
-1,3407,1,test,Precision,fold,0.9403,,,1,one held-out fold
-1,3407,1,test,Recall,fold,0.8955,,,1,one held-out fold
-1,3407,1,test,F1,fold,0.9173,,,1,one held-out fold
+1,3407,1,test,Accuracy,fold,0.9091,,,1,one held-out fold
+1,3407,1,test,Precision,fold,0.8982,,,1,one held-out fold
+1,3407,1,test,Recall,fold,0.9227,,,1,one held-out fold
+1,3407,1,test,F1,fold,0.9103,,,1,one held-out fold
 1,3407,1,test,AUC,fold,0.958,,,1,one held-out fold
 1,3407,1,test,AUPR,fold,0.9568,,,1,one held-out fold
-1,3407,2,test,Accuracy,fold,0.917,,,1,one held-out fold
-1,3407,2,test,Precision,fold,0.9142,,,1,one held-out fold
-1,3407,2,test,Recall,fold,0.9205,,,1,one held-out fold
-1,3407,2,test,F1,fold,0.9173,,,1,one held-out fold
+1,3407,2,test,Accuracy,fold,0.9057,,,1,one held-out fold
+1,3407,2,test,Precision,fold,0.8872,,,1,one held-out fold
+1,3407,2,test,Recall,fold,0.9295,,,1,one held-out fold
+1,3407,2,test,F1,fold,0.9079,,,1,one held-out fold
 1,3407,2,test,AUC,fold,0.9635,,,1,one held-out fold
 1,3407,2,test,AUPR,fold,0.9681,,,1,one held-out fold
-1,3407,3,test,Accuracy,fold,0.9034,,,1,one held-out fold
-1,3407,3,test,Precision,fold,0.9007,,,1,one held-out fold
-1,3407,3,test,Recall,fold,0.9068,,,1,one held-out fold
-1,3407,3,test,F1,fold,0.9037,,,1,one held-out fold
+1,3407,3,test,Accuracy,fold,0.8898,,,1,one held-out fold
+1,3407,3,test,Precision,fold,0.9256,,,1,one held-out fold
+1,3407,3,test,Recall,fold,0.8477,,,1,one held-out fold
+1,3407,3,test,F1,fold,0.8849,,,1,one held-out fold
 1,3407,3,test,AUC,fold,0.9472,,,1,one held-out fold
 1,3407,3,test,AUPR,fold,0.9477,,,1,one held-out fold
-1,3407,4,test,Accuracy,fold,0.9295,,,1,one held-out fold
-1,3407,4,test,Precision,fold,0.9257,,,1,one held-out fold
-1,3407,4,test,Recall,fold,0.9341,,,1,one held-out fold
-1,3407,4,test,F1,fold,0.9299,,,1,one held-out fold
+1,3407,4,test,Accuracy,fold,0.9273,,,1,one held-out fold
+1,3407,4,test,Precision,fold,0.9253,,,1,one held-out fold
+1,3407,4,test,Recall,fold,0.9295,,,1,one held-out fold
+1,3407,4,test,F1,fold,0.9274,,,1,one held-out fold
 1,3407,4,test,AUC,fold,0.9714,,,1,one held-out fold
 1,3407,4,test,AUPR,fold,0.9692,,,1,one held-out fold
-1,3407,5,test,Accuracy,fold,0.9178,,,1,one held-out fold
-1,3407,5,test,Precision,fold,0.9006,,,1,one held-out fold
-1,3407,5,test,Recall,fold,0.9392,,,1,one held-out fold
-1,3407,5,test,F1,fold,0.9195,,,1,one held-out fold
+1,3407,5,test,Accuracy,fold,0.9144,,,1,one held-out fold
+1,3407,5,test,Precision,fold,0.8915,,,1,one held-out fold
+1,3407,5,test,Recall,fold,0.9437,,,1,one held-out fold
+1,3407,5,test,F1,fold,0.9168,,,1,one held-out fold
 1,3407,5,test,AUC,fold,0.9658,,,1,one held-out fold
 1,3407,5,test,AUPR,fold,0.9667,,,1,one held-out fold
-1,3407,,test,Accuracy,seed,0.9174,0.008322739933459417,0,5,five held-out folds within one seed
-1,3407,,test,Precision,seed,0.9163,0.015222483371644743,0,5,five held-out folds within one seed
-1,3407,,test,Recall,seed,0.91922,0.016365500297882758,0,5,five held-out folds within one seed
-1,3407,,test,F1,seed,0.91754,0.008345921159464665,0,5,five held-out folds within one seed
+1,3407,,test,Accuracy,seed,0.90926,0.012192227032006904,0,5,five held-out folds within one seed
+1,3407,,test,Precision,seed,0.90556,0.016614523766873376,0,5,five held-out folds within one seed
+1,3407,,test,Recall,seed,0.91462,0.034152739275203084,0,5,five held-out folds within one seed
+1,3407,,test,F1,seed,0.90946,0.014014649478313742,0,5,five held-out folds within one seed
 1,3407,,test,AUC,seed,0.96118,0.008206436498261593,0,5,five held-out folds within one seed
 1,3407,,test,AUPR,seed,0.9617,0.008273088903184823,0,5,five held-out folds within one seed
-2,42,1,test,Accuracy,fold,0.9099,,,1,one held-out fold
-2,42,1,test,Precision,fold,0.9045,,,1,one held-out fold
-2,42,1,test,Recall,fold,0.9167,,,1,one held-out fold
-2,42,1,test,F1,fold,0.9105,,,1,one held-out fold
+2,42,1,test,Accuracy,fold,0.9046,,,1,one held-out fold
+2,42,1,test,Precision,fold,0.8869,,,1,one held-out fold
+2,42,1,test,Recall,fold,0.9274,,,1,one held-out fold
+2,42,1,test,F1,fold,0.9067,,,1,one held-out fold
 2,42,1,test,AUC,fold,0.9653,,,1,one held-out fold
 2,42,1,test,AUPR,fold,0.9629,,,1,one held-out fold
-2,42,2,test,Accuracy,fold,0.8831,,,1,one held-out fold
-2,42,2,test,Precision,fold,0.878,,,1,one held-out fold
-2,42,2,test,Recall,fold,0.8898,,,1,one held-out fold
-2,42,2,test,F1,fold,0.8838,,,1,one held-out fold
+2,42,2,test,Accuracy,fold,0.8723,,,1,one held-out fold
+2,42,2,test,Precision,fold,0.829,,,1,one held-out fold
+2,42,2,test,Recall,fold,0.9382,,,1,one held-out fold
+2,42,2,test,F1,fold,0.8802,,,1,one held-out fold
 2,42,2,test,AUC,fold,0.9482,,,1,one held-out fold
 2,42,2,test,AUPR,fold,0.9506,,,1,one held-out fold
-2,42,3,test,Accuracy,fold,0.8952,,,1,one held-out fold
-2,42,3,test,Precision,fold,0.8995,,,1,one held-out fold
-2,42,3,test,Recall,fold,0.8898,,,1,one held-out fold
-2,42,3,test,F1,fold,0.8946,,,1,one held-out fold
+2,42,3,test,Accuracy,fold,0.8858,,,1,one held-out fold
+2,42,3,test,Precision,fold,0.9335,,,1,one held-out fold
+2,42,3,test,Recall,fold,0.8306,,,1,one held-out fold
+2,42,3,test,F1,fold,0.8791,,,1,one held-out fold
 2,42,3,test,AUC,fold,0.9404,,,1,one held-out fold
 2,42,3,test,AUPR,fold,0.9434,,,1,one held-out fold
-2,42,4,test,Accuracy,fold,0.9019,,,1,one held-out fold
-2,42,4,test,Precision,fold,0.8924,,,1,one held-out fold
-2,42,4,test,Recall,fold,0.914,,,1,one held-out fold
-2,42,4,test,F1,fold,0.9031,,,1,one held-out fold
+2,42,4,test,Accuracy,fold,0.8965,,,1,one held-out fold
+2,42,4,test,Precision,fold,0.8772,,,1,one held-out fold
+2,42,4,test,Recall,fold,0.922,,,1,one held-out fold
+2,42,4,test,F1,fold,0.8991,,,1,one held-out fold
 2,42,4,test,AUC,fold,0.9646,,,1,one held-out fold
 2,42,4,test,AUPR,fold,0.9632,,,1,one held-out fold
-2,42,5,test,Accuracy,fold,0.8767,,,1,one held-out fold
-2,42,5,test,Precision,fold,0.8504,,,1,one held-out fold
-2,42,5,test,Recall,fold,0.9142,,,1,one held-out fold
-2,42,5,test,F1,fold,0.8811,,,1,one held-out fold
+2,42,5,test,Accuracy,fold,0.8713,,,1,one held-out fold
+2,42,5,test,Precision,fold,0.8542,,,1,one held-out fold
+2,42,5,test,Recall,fold,0.8954,,,1,one held-out fold
+2,42,5,test,F1,fold,0.8743,,,1,one held-out fold
 2,42,5,test,AUC,fold,0.9423,,,1,one held-out fold
 2,42,5,test,AUPR,fold,0.9376,,,1,one held-out fold
-2,42,,test,Accuracy,seed,0.89336,0.012105469838052557,0,5,five held-out folds within one seed
-2,42,,test,Precision,seed,0.88496,0.019449483283624756,0,5,five held-out folds within one seed
-2,42,,test,Recall,seed,0.9049,0.012365759176047363,0,5,five held-out folds within one seed
-2,42,,test,F1,seed,0.89462,0.011170926550649225,0,5,five held-out folds within one seed
+2,42,,test,Accuracy,seed,0.8861,0.013114724549147038,0,5,five held-out folds within one seed
+2,42,,test,Precision,seed,0.8761599999999999,0.03495886725853687,0,5,five held-out folds within one seed
+2,42,,test,Recall,seed,0.90272,0.038715702240822145,0,5,five held-out folds within one seed
+2,42,,test,F1,seed,0.88788,0.012653600278181697,0,5,five held-out folds within one seed
 2,42,,test,AUC,seed,0.95216,0.010757434638425654,0,5,five held-out folds within one seed
 2,42,,test,AUPR,seed,0.9515399999999999,0.01026130595976943,0,5,five held-out folds within one seed
-2,2024,1,test,Accuracy,fold,0.8737,,,1,one held-out fold
-2,2024,1,test,Precision,fold,0.8458,,,1,one held-out fold
+2,2024,1,test,Accuracy,fold,0.8669,,,1,one held-out fold
+2,2024,1,test,Precision,fold,0.8354,,,1,one held-out fold
 2,2024,1,test,Recall,fold,0.914,,,1,one held-out fold
-2,2024,1,test,F1,fold,0.8786,,,1,one held-out fold
+2,2024,1,test,F1,fold,0.8729,,,1,one held-out fold
 2,2024,1,test,AUC,fold,0.9429,,,1,one held-out fold
 2,2024,1,test,AUPR,fold,0.9446,,,1,one held-out fold
-2,2024,2,test,Accuracy,fold,0.918,,,1,one held-out fold
-2,2024,2,test,Precision,fold,0.9214,,,1,one held-out fold
-2,2024,2,test,Recall,fold,0.914,,,1,one held-out fold
-2,2024,2,test,F1,fold,0.9177,,,1,one held-out fold
+2,2024,2,test,Accuracy,fold,0.9073,,,1,one held-out fold
+2,2024,2,test,Precision,fold,0.8741,,,1,one held-out fold
+2,2024,2,test,Recall,fold,0.9516,,,1,one held-out fold
+2,2024,2,test,F1,fold,0.9112,,,1,one held-out fold
 2,2024,2,test,AUC,fold,0.971,,,1,one held-out fold
 2,2024,2,test,AUPR,fold,0.9736,,,1,one held-out fold
-2,2024,3,test,Accuracy,fold,0.879,,,1,one held-out fold
-2,2024,3,test,Precision,fold,0.8264,,,1,one held-out fold
-2,2024,3,test,Recall,fold,0.9597,,,1,one held-out fold
-2,2024,3,test,F1,fold,0.8881,,,1,one held-out fold
+2,2024,3,test,Accuracy,fold,0.8831,,,1,one held-out fold
+2,2024,3,test,Precision,fold,0.8947,,,1,one held-out fold
+2,2024,3,test,Recall,fold,0.8683,,,1,one held-out fold
+2,2024,3,test,F1,fold,0.8813,,,1,one held-out fold
 2,2024,3,test,AUC,fold,0.9507,,,1,one held-out fold
 2,2024,3,test,AUPR,fold,0.9438,,,1,one held-out fold
 2,2024,4,test,Accuracy,fold,0.8952,,,1,one held-out fold
-2,2024,4,test,Precision,fold,0.8889,,,1,one held-out fold
-2,2024,4,test,Recall,fold,0.9032,,,1,one held-out fold
-2,2024,4,test,F1,fold,0.896,,,1,one held-out fold
+2,2024,4,test,Precision,fold,0.9249,,,1,one held-out fold
+2,2024,4,test,Recall,fold,0.8602,,,1,one held-out fold
+2,2024,4,test,F1,fold,0.8914,,,1,one held-out fold
 2,2024,4,test,AUC,fold,0.9533,,,1,one held-out fold
 2,2024,4,test,AUPR,fold,0.9565,,,1,one held-out fold
-2,2024,5,test,Accuracy,fold,0.9021,,,1,one held-out fold
-2,2024,5,test,Precision,fold,0.875,,,1,one held-out fold
-2,2024,5,test,Recall,fold,0.9383,,,1,one held-out fold
-2,2024,5,test,F1,fold,0.9056,,,1,one held-out fold
+2,2024,5,test,Accuracy,fold,0.9008,,,1,one held-out fold
+2,2024,5,test,Precision,fold,0.8843,,,1,one held-out fold
+2,2024,5,test,Recall,fold,0.9223,,,1,one held-out fold
+2,2024,5,test,F1,fold,0.9029,,,1,one held-out fold
 2,2024,5,test,AUC,fold,0.9611,,,1,one held-out fold
 2,2024,5,test,AUPR,fold,0.9626,,,1,one held-out fold
-2,2024,,test,Accuracy,seed,0.8936000000000001,0.01599587446812459,0,5,five held-out folds within one seed
-2,2024,,test,Precision,seed,0.8715,0.03316480061752218,0,5,five held-out folds within one seed
-2,2024,,test,Recall,seed,0.92584,0.020467984756687693,0,5,five held-out folds within one seed
-2,2024,,test,F1,seed,0.8972,0.013572177422948728,0,5,five held-out folds within one seed
+2,2024,,test,Accuracy,seed,0.89066,0.014296936734839394,0,5,five held-out folds within one seed
+2,2024,,test,Precision,seed,0.88268,0.02911579639989263,0,5,five held-out folds within one seed
+2,2024,,test,Recall,seed,0.90328,0.0343248831024958,0,5,five held-out folds within one seed
+2,2024,,test,F1,seed,0.89194,0.01390749438252629,0,5,five held-out folds within one seed
 2,2024,,test,AUC,seed,0.9558,0.009568698971124546,0,5,five held-out folds within one seed
 2,2024,,test,AUPR,seed,0.95622,0.011243913909311131,0,5,five held-out folds within one seed
-2,3407,1,test,Accuracy,fold,0.8884,,,1,one held-out fold
-2,3407,1,test,Precision,fold,0.8916,,,1,one held-out fold
-2,3407,1,test,Recall,fold,0.8844,,,1,one held-out fold
-2,3407,1,test,F1,fold,0.888,,,1,one held-out fold
+2,3407,1,test,Accuracy,fold,0.8871,,,1,one held-out fold
+2,3407,1,test,Precision,fold,0.8934,,,1,one held-out fold
+2,3407,1,test,Recall,fold,0.879,,,1,one held-out fold
+2,3407,1,test,F1,fold,0.8862,,,1,one held-out fold
 2,3407,1,test,AUC,fold,0.9485,,,1,one held-out fold
 2,3407,1,test,AUPR,fold,0.9476,,,1,one held-out fold
-2,3407,2,test,Accuracy,fold,0.9005,,,1,one held-out fold
-2,3407,2,test,Precision,fold,0.9005,,,1,one held-out fold
-2,3407,2,test,Recall,fold,0.9005,,,1,one held-out fold
-2,3407,2,test,F1,fold,0.9005,,,1,one held-out fold
+2,3407,2,test,Accuracy,fold,0.8965,,,1,one held-out fold
+2,3407,2,test,Precision,fold,0.9041,,,1,one held-out fold
+2,3407,2,test,Recall,fold,0.8871,,,1,one held-out fold
+2,3407,2,test,F1,fold,0.8955,,,1,one held-out fold
 2,3407,2,test,AUC,fold,0.9532,,,1,one held-out fold
 2,3407,2,test,AUPR,fold,0.9498,,,1,one held-out fold
-2,3407,3,test,Accuracy,fold,0.8831,,,1,one held-out fold
-2,3407,3,test,Precision,fold,0.8501,,,1,one held-out fold
-2,3407,3,test,Recall,fold,0.9301,,,1,one held-out fold
-2,3407,3,test,F1,fold,0.8883,,,1,one held-out fold
+2,3407,3,test,Accuracy,fold,0.8817,,,1,one held-out fold
+2,3407,3,test,Precision,fold,0.8717,,,1,one held-out fold
+2,3407,3,test,Recall,fold,0.8952,,,1,one held-out fold
+2,3407,3,test,F1,fold,0.8833,,,1,one held-out fold
 2,3407,3,test,AUC,fold,0.941,,,1,one held-out fold
 2,3407,3,test,AUPR,fold,0.9377,,,1,one held-out fold
-2,3407,4,test,Accuracy,fold,0.8884,,,1,one held-out fold
-2,3407,4,test,Precision,fold,0.8916,,,1,one held-out fold
-2,3407,4,test,Recall,fold,0.8844,,,1,one held-out fold
-2,3407,4,test,F1,fold,0.888,,,1,one held-out fold
+2,3407,4,test,Accuracy,fold,0.8831,,,1,one held-out fold
+2,3407,4,test,Precision,fold,0.8969,,,1,one held-out fold
+2,3407,4,test,Recall,fold,0.8656,,,1,one held-out fold
+2,3407,4,test,F1,fold,0.881,,,1,one held-out fold
 2,3407,4,test,AUC,fold,0.954,,,1,one held-out fold
 2,3407,4,test,AUPR,fold,0.956,,,1,one held-out fold
-2,3407,5,test,Accuracy,fold,0.9303,,,1,one held-out fold
-2,3407,5,test,Precision,fold,0.9421,,,1,one held-out fold
-2,3407,5,test,Recall,fold,0.9169,,,1,one held-out fold
-2,3407,5,test,F1,fold,0.9293,,,1,one held-out fold
+2,3407,5,test,Accuracy,fold,0.9263,,,1,one held-out fold
+2,3407,5,test,Precision,fold,0.9251,,,1,one held-out fold
+2,3407,5,test,Recall,fold,0.9276,,,1,one held-out fold
+2,3407,5,test,F1,fold,0.9264,,,1,one held-out fold
 2,3407,5,test,AUC,fold,0.9632,,,1,one held-out fold
 2,3407,5,test,AUPR,fold,0.9694,,,1,one held-out fold
-2,3407,,test,Accuracy,seed,0.8981399999999999,0.01706324705324284,0,5,five held-out folds within one seed
-2,3407,,test,Precision,seed,0.89518,0.029283538037607436,0,5,five held-out folds within one seed
-2,3407,,test,Recall,seed,0.90326,0.018030263447881213,0,5,five held-out folds within one seed
-2,3407,,test,F1,seed,0.89882,0.01597916142981227,0,5,five held-out folds within one seed
+2,3407,,test,Accuracy,seed,0.89494,0.016509585094726033,0,5,five held-out folds within one seed
+2,3407,,test,Precision,seed,0.89824,0.017235962404229133,0,5,five held-out folds within one seed
+2,3407,,test,Recall,seed,0.8909,0.02079192150812424,0,5,five held-out folds within one seed
+2,3407,,test,F1,seed,0.8944799999999999,0.016704418577131026,0,5,five held-out folds within one seed
 2,3407,,test,AUC,seed,0.9519799999999999,0.007268122178389681,0,5,five held-out folds within one seed
 2,3407,,test,AUPR,seed,0.9521,0.01046326908762268,0,5,five held-out folds within one seed
-3,42,1,test,Accuracy,fold,0.9195,,,1,one held-out fold
-3,42,1,test,Precision,fold,0.9204,,,1,one held-out fold
-3,42,1,test,Recall,fold,0.9185,,,1,one held-out fold
-3,42,1,test,F1,fold,0.9194,,,1,one held-out fold
+3,42,1,test,Accuracy,fold,0.9099,,,1,one held-out fold
+3,42,1,test,Precision,fold,0.9361,,,1,one held-out fold
+3,42,1,test,Recall,fold,0.8798,,,1,one held-out fold
+3,42,1,test,F1,fold,0.9071,,,1,one held-out fold
 3,42,1,test,AUC,fold,0.9593,,,1,one held-out fold
 3,42,1,test,AUPR,fold,0.9632,,,1,one held-out fold
-3,42,2,test,Accuracy,fold,0.9099,,,1,one held-out fold
-3,42,2,test,Precision,fold,0.9134,,,1,one held-out fold
-3,42,2,test,Recall,fold,0.9056,,,1,one held-out fold
-3,42,2,test,F1,fold,0.9095,,,1,one held-out fold
+3,42,2,test,Accuracy,fold,0.897,,,1,one held-out fold
+3,42,2,test,Precision,fold,0.8585,,,1,one held-out fold
+3,42,2,test,Recall,fold,0.9506,,,1,one held-out fold
+3,42,2,test,F1,fold,0.9022,,,1,one held-out fold
 3,42,2,test,AUC,fold,0.9612,,,1,one held-out fold
 3,42,2,test,AUPR,fold,0.9541,,,1,one held-out fold
-3,42,3,test,Accuracy,fold,0.9024,,,1,one held-out fold
-3,42,3,test,Precision,fold,0.8898,,,1,one held-out fold
+3,42,3,test,Accuracy,fold,0.9002,,,1,one held-out fold
+3,42,3,test,Precision,fold,0.8861,,,1,one held-out fold
 3,42,3,test,Recall,fold,0.9185,,,1,one held-out fold
-3,42,3,test,F1,fold,0.9039,,,1,one held-out fold
+3,42,3,test,F1,fold,0.902,,,1,one held-out fold
 3,42,3,test,AUC,fold,0.9615,,,1,one held-out fold
 3,42,3,test,AUPR,fold,0.96,,,1,one held-out fold
-3,42,4,test,Accuracy,fold,0.9195,,,1,one held-out fold
-3,42,4,test,Precision,fold,0.9413,,,1,one held-out fold
-3,42,4,test,Recall,fold,0.8948,,,1,one held-out fold
-3,42,4,test,F1,fold,0.9175,,,1,one held-out fold
+3,42,4,test,Accuracy,fold,0.912,,,1,one held-out fold
+3,42,4,test,Precision,fold,0.9103,,,1,one held-out fold
+3,42,4,test,Recall,fold,0.9142,,,1,one held-out fold
+3,42,4,test,F1,fold,0.9122,,,1,one held-out fold
 3,42,4,test,AUC,fold,0.9654,,,1,one held-out fold
 3,42,4,test,AUPR,fold,0.972,,,1,one held-out fold
-3,42,5,test,Accuracy,fold,0.9211,,,1,one held-out fold
-3,42,5,test,Precision,fold,0.9284,,,1,one held-out fold
-3,42,5,test,Recall,fold,0.9126,,,1,one held-out fold
-3,42,5,test,F1,fold,0.9204,,,1,one held-out fold
+3,42,5,test,Accuracy,fold,0.9158,,,1,one held-out fold
+3,42,5,test,Precision,fold,0.9412,,,1,one held-out fold
+3,42,5,test,Recall,fold,0.887,,,1,one held-out fold
+3,42,5,test,F1,fold,0.9133,,,1,one held-out fold
 3,42,5,test,AUC,fold,0.9589,,,1,one held-out fold
 3,42,5,test,AUPR,fold,0.9507,,,1,one held-out fold
-3,42,,test,Accuracy,seed,0.91448,0.0072267281670199855,0,5,five held-out folds within one seed
-3,42,,test,Precision,seed,0.91866,0.017152445889726628,0,5,five held-out folds within one seed
-3,42,,test,Recall,seed,0.91,0.008962812058723516,0,5,five held-out folds within one seed
-3,42,,test,F1,seed,0.91414,0.006395811129168829,0,5,five held-out folds within one seed
+3,42,,test,Accuracy,seed,0.90698,0.007170606668894889,0,5,five held-out folds within one seed
+3,42,,test,Precision,seed,0.90644,0.031031699921209605,0,5,five held-out folds within one seed
+3,42,,test,Recall,seed,0.91002,0.025216217004142383,0,5,five held-out folds within one seed
+3,42,,test,F1,seed,0.90736,0.004777698190551593,0,5,five held-out folds within one seed
 3,42,,test,AUC,seed,0.96126,0.002307032726252502,0,5,five held-out folds within one seed
 3,42,,test,AUPR,seed,0.96,0.007423476274630368,0,5,five held-out folds within one seed
-3,2024,1,test,Accuracy,fold,0.8873,,,1,one held-out fold
-3,2024,1,test,Precision,fold,0.8661,,,1,one held-out fold
-3,2024,1,test,Recall,fold,0.9163,,,1,one held-out fold
-3,2024,1,test,F1,fold,0.8905,,,1,one held-out fold
+3,2024,1,test,Accuracy,fold,0.8809,,,1,one held-out fold
+3,2024,1,test,Precision,fold,0.8645,,,1,one held-out fold
+3,2024,1,test,Recall,fold,0.9034,,,1,one held-out fold
+3,2024,1,test,F1,fold,0.8835,,,1,one held-out fold
 3,2024,1,test,AUC,fold,0.9617,,,1,one held-out fold
 3,2024,1,test,AUPR,fold,0.9658,,,1,one held-out fold
-3,2024,2,test,Accuracy,fold,0.9088,,,1,one held-out fold
-3,2024,2,test,Precision,fold,0.9097,,,1,one held-out fold
-3,2024,2,test,Recall,fold,0.9077,,,1,one held-out fold
-3,2024,2,test,F1,fold,0.9087,,,1,one held-out fold
+3,2024,2,test,Accuracy,fold,0.897,,,1,one held-out fold
+3,2024,2,test,Precision,fold,0.8671,,,1,one held-out fold
+3,2024,2,test,Recall,fold,0.9378,,,1,one held-out fold
+3,2024,2,test,F1,fold,0.901,,,1,one held-out fold
 3,2024,2,test,AUC,fold,0.9618,,,1,one held-out fold
 3,2024,2,test,AUPR,fold,0.9641,,,1,one held-out fold
-3,2024,3,test,Accuracy,fold,0.9088,,,1,one held-out fold
-3,2024,3,test,Precision,fold,0.9262,,,1,one held-out fold
-3,2024,3,test,Recall,fold,0.8884,,,1,one held-out fold
-3,2024,3,test,F1,fold,0.9069,,,1,one held-out fold
+3,2024,3,test,Accuracy,fold,0.9024,,,1,one held-out fold
+3,2024,3,test,Precision,fold,0.9032,,,1,one held-out fold
+3,2024,3,test,Recall,fold,0.9013,,,1,one held-out fold
+3,2024,3,test,F1,fold,0.9023,,,1,one held-out fold
 3,2024,3,test,AUC,fold,0.9552,,,1,one held-out fold
 3,2024,3,test,AUPR,fold,0.9592,,,1,one held-out fold
-3,2024,4,test,Accuracy,fold,0.9045,,,1,one held-out fold
-3,2024,4,test,Precision,fold,0.9089,,,1,one held-out fold
-3,2024,4,test,Recall,fold,0.8991,,,1,one held-out fold
-3,2024,4,test,F1,fold,0.904,,,1,one held-out fold
+3,2024,4,test,Accuracy,fold,0.8884,,,1,one held-out fold
+3,2024,4,test,Precision,fold,0.8649,,,1,one held-out fold
+3,2024,4,test,Recall,fold,0.9206,,,1,one held-out fold
+3,2024,4,test,F1,fold,0.8919,,,1,one held-out fold
 3,2024,4,test,AUC,fold,0.9539,,,1,one held-out fold
 3,2024,4,test,AUPR,fold,0.9552,,,1,one held-out fold
-3,2024,5,test,Accuracy,fold,0.9019,,,1,one held-out fold
-3,2024,5,test,Precision,fold,0.8985,,,1,one held-out fold
-3,2024,5,test,Recall,fold,0.9062,,,1,one held-out fold
-3,2024,5,test,F1,fold,0.9023,,,1,one held-out fold
+3,2024,5,test,Accuracy,fold,0.8966,,,1,one held-out fold
+3,2024,5,test,Precision,fold,0.8811,,,1,one held-out fold
+3,2024,5,test,Recall,fold,0.9168,,,1,one held-out fold
+3,2024,5,test,F1,fold,0.8986,,,1,one held-out fold
 3,2024,5,test,AUC,fold,0.954,,,1,one held-out fold
 3,2024,5,test,AUPR,fold,0.9559,,,1,one held-out fold
-3,2024,,test,Accuracy,seed,0.9022600000000001,0.007930851152303917,0,5,five held-out folds within one seed
-3,2024,,test,Precision,seed,0.90188,0.01996761377831614,0,5,five held-out folds within one seed
-3,2024,,test,Recall,seed,0.90354,0.009339507481660911,0,5,five held-out folds within one seed
-3,2024,,test,F1,seed,0.90248,0.006388865313966179,0,5,five held-out folds within one seed
+3,2024,,test,Accuracy,seed,0.89306,0.007548138843450077,0,5,five held-out folds within one seed
+3,2024,,test,Precision,seed,0.87616,0.014835039602239013,0,5,five held-out folds within one seed
+3,2024,,test,Recall,seed,0.91598,0.013205211092595218,0,5,five held-out folds within one seed
+3,2024,,test,F1,seed,0.89546,0.006972115891176807,0,5,five held-out folds within one seed
 3,2024,,test,AUC,seed,0.95732,0.003646038946582994,0,5,five held-out folds within one seed
 3,2024,,test,AUPR,seed,0.96004,0.004264551559073925,0,5,five held-out folds within one seed
-3,3407,1,test,Accuracy,fold,0.9109,,,1,one held-out fold
-3,3407,1,test,Precision,fold,0.9246,,,1,one held-out fold
-3,3407,1,test,Recall,fold,0.8948,,,1,one held-out fold
-3,3407,1,test,F1,fold,0.9095,,,1,one held-out fold
+3,3407,1,test,Accuracy,fold,0.9024,,,1,one held-out fold
+3,3407,1,test,Precision,fold,0.8882,,,1,one held-out fold
+3,3407,1,test,Recall,fold,0.9206,,,1,one held-out fold
+3,3407,1,test,F1,fold,0.9041,,,1,one held-out fold
 3,3407,1,test,AUC,fold,0.9594,,,1,one held-out fold
 3,3407,1,test,AUPR,fold,0.9634,,,1,one held-out fold
-3,3407,2,test,Accuracy,fold,0.9238,,,1,one held-out fold
-3,3407,2,test,Precision,fold,0.9341,,,1,one held-out fold
-3,3407,2,test,Recall,fold,0.912,,,1,one held-out fold
-3,3407,2,test,F1,fold,0.9229,,,1,one held-out fold
+3,3407,2,test,Accuracy,fold,0.9067,,,1,one held-out fold
+3,3407,2,test,Precision,fold,0.8828,,,1,one held-out fold
+3,3407,2,test,Recall,fold,0.9378,,,1,one held-out fold
+3,3407,2,test,F1,fold,0.9095,,,1,one held-out fold
 3,3407,2,test,AUC,fold,0.9745,,,1,one held-out fold
 3,3407,2,test,AUPR,fold,0.9781,,,1,one held-out fold
-3,3407,3,test,Accuracy,fold,0.8873,,,1,one held-out fold
-3,3407,3,test,Precision,fold,0.88,,,1,one held-out fold
-3,3407,3,test,Recall,fold,0.897,,,1,one held-out fold
-3,3407,3,test,F1,fold,0.8884,,,1,one held-out fold
+3,3407,3,test,Accuracy,fold,0.8788,,,1,one held-out fold
+3,3407,3,test,Precision,fold,0.8537,,,1,one held-out fold
+3,3407,3,test,Recall,fold,0.9142,,,1,one held-out fold
+3,3407,3,test,F1,fold,0.8829,,,1,one held-out fold
 3,3407,3,test,AUC,fold,0.9456,,,1,one held-out fold
 3,3407,3,test,AUPR,fold,0.9425,,,1,one held-out fold
-3,3407,4,test,Accuracy,fold,0.9174,,,1,one held-out fold
-3,3407,4,test,Precision,fold,0.9027,,,1,one held-out fold
-3,3407,4,test,Recall,fold,0.9356,,,1,one held-out fold
-3,3407,4,test,F1,fold,0.9189,,,1,one held-out fold
+3,3407,4,test,Accuracy,fold,0.9163,,,1,one held-out fold
+3,3407,4,test,Precision,fold,0.8975,,,1,one held-out fold
+3,3407,4,test,Recall,fold,0.9399,,,1,one held-out fold
+3,3407,4,test,F1,fold,0.9182,,,1,one held-out fold
 3,3407,4,test,AUC,fold,0.9608,,,1,one held-out fold
 3,3407,4,test,AUPR,fold,0.9637,,,1,one held-out fold
-3,3407,5,test,Accuracy,fold,0.9094,,,1,one held-out fold
-3,3407,5,test,Precision,fold,0.9103,,,1,one held-out fold
-3,3407,5,test,Recall,fold,0.9083,,,1,one held-out fold
-3,3407,5,test,F1,fold,0.9093,,,1,one held-out fold
+3,3407,5,test,Accuracy,fold,0.8966,,,1,one held-out fold
+3,3407,5,test,Precision,fold,0.875,,,1,one held-out fold
+3,3407,5,test,Recall,fold,0.9254,,,1,one held-out fold
+3,3407,5,test,F1,fold,0.8995,,,1,one held-out fold
 3,3407,5,test,AUC,fold,0.9626,,,1,one held-out fold
 3,3407,5,test,AUPR,fold,0.964,,,1,one held-out fold
-3,3407,,test,Accuracy,seed,0.90976,0.012339951377537918,0,5,five held-out folds within one seed
-3,3407,,test,Precision,seed,0.91034,0.018691024584008238,0,5,five held-out folds within one seed
-3,3407,,test,Recall,seed,0.90954,0.014568678732129402,0,5,five held-out folds within one seed
-3,3407,,test,F1,seed,0.9098,0.011939179201268434,0,5,five held-out folds within one seed
+3,3407,,test,Accuracy,seed,0.90016,0.012467654149839084,0,5,five held-out folds within one seed
+3,3407,,test,Precision,seed,0.87944,0.014808457043189867,0,5,five held-out folds within one seed
+3,3407,,test,Recall,seed,0.92758,0.009886637446574021,0,5,five held-out folds within one seed
+3,3407,,test,F1,seed,0.90284,0.011752718834380407,0,5,five held-out folds within one seed
 3,3407,,test,AUC,seed,0.96058,0.009205302819570913,0,5,five held-out folds within one seed
 3,3407,,test,AUPR,seed,0.96234,0.01138184519311345,0,5,five held-out folds within one seed
-1,,,test,Accuracy,dataset,0.91152,0.0051711507423396474,1,3,seed-level five-fold means
-1,,,test,Precision,dataset,0.9094533333333333,0.007762585479937269,1,3,seed-level five-fold means
-1,,,test,Recall,dataset,0.9148666666666667,0.005417170233002954,1,3,seed-level five-fold means
-1,,,test,F1,dataset,0.9118333333333334,0.004969399695469601,1,3,seed-level five-fold means
+1,,,test,Accuracy,dataset,0.90518,0.0035402259814875667,1,3,seed-level five-fold means
+1,,,test,Precision,dataset,0.8986466666666667,0.006010535195249529,1,3,seed-level five-fold means
+1,,,test,Recall,dataset,0.9139266666666667,0.0013239838871124366,1,3,seed-level five-fold means
+1,,,test,F1,dataset,0.9058933333333333,0.0030989245446337386,1,3,seed-level five-fold means
 1,,,test,AUC,dataset,0.96166,0.001808424728873147,1,3,seed-level five-fold means
 1,,,test,AUPR,dataset,0.9627266666666666,0.0024845388572798106,1,3,seed-level five-fold means
-2,,,test,Accuracy,dataset,0.8950333333333333,0.0026931270548069177,1,3,seed-level five-fold means
-2,,,test,Precision,dataset,0.88388,0.011876885113530359,1,3,seed-level five-fold means
-2,,,test,Recall,dataset,0.9113333333333333,0.012589874238185758,1,3,seed-level five-fold means
-2,,,test,F1,dataset,0.89688,0.0021182067887720434,1,3,seed-level five-fold means
+2,,,test,Accuracy,dataset,0.8905666666666666,0.004420739003077784,1,3,seed-level five-fold means
+2,,,test,Precision,dataset,0.8856933333333333,0.011344237891252737,1,3,seed-level five-fold means
+2,,,test,Recall,dataset,0.8989666666666667,0.006991547277486786,1,3,seed-level five-fold means
+2,,,test,F1,dataset,0.8914333333333333,0.003329043906789624,1,3,seed-level five-fold means
 2,,,test,AUC,dataset,0.9533133333333333,0.002155396328597914,1,3,seed-level five-fold means
 2,,,test,AUPR,dataset,0.9532866666666666,0.0025557255982075577,1,3,seed-level five-fold means
-3,,,test,Accuracy,dataset,0.9088333333333334,0.006162477856620071,1,3,seed-level five-fold means
-3,,,test,Precision,dataset,0.9102933333333334,0.008390097337536286,1,3,seed-level five-fold means
-3,,,test,Recall,dataset,0.9076933333333334,0.003604238245917352,1,3,seed-level five-fold means
-3,,,test,F1,dataset,0.9088066666666667,0.005893125939035535,1,3,seed-level five-fold means
+3,,,test,Accuracy,dataset,0.9000666666666667,0.006960469332834793,1,3,seed-level five-fold means
+3,,,test,Precision,dataset,0.8873466666666667,0.016616441656784803,1,3,seed-level five-fold means
+3,,,test,Recall,dataset,0.91786,0.008929680845360555,1,3,seed-level five-fold means
+3,,,test,F1,dataset,0.9018866666666667,0.006007007019584162,1,3,seed-level five-fold means
 3,,,test,AUC,dataset,0.95972,0.0021060864179800695,1,3,seed-level five-fold means
 3,,,test,AUPR,dataset,0.9607933333333333,0.0013396019309232564,1,3,seed-level five-fold means

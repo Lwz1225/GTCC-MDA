@@ -1,5 +1,5 @@
 {
-  "created_at_utc": "2026-11-01T12:54:47.304673+00:00",
+  "created_at_utc": "2026-12-02T16:07:04.627468+00:00",
   "complete": true,
   "test_fixture_only": false,
   "datasets": [
@@ -35,24 +35,24 @@
       "dataset": 1,
       "seed": 42,
       "source_paths": {
-        "metrics": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\seed_42\\metrics.csv",
-        "summary": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\seed_42.txt",
-        "config": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\seed_42\\experiment_config.json",
-        "fprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\seed_42\\fprs_1.csv",
-        "tprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\seed_42\\tprs_1.csv",
-        "recalls_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\seed_42\\recalls_1.csv",
-        "precisions_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\seed_42\\precisions_1.csv",
-        "runner_state": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\seed_42\\runner_state.json"
+        "metrics": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1\\seed_42\\metrics.csv",
+        "summary": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1\\seed_42.txt",
+        "config": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1\\seed_42\\experiment_config.json",
+        "fprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1\\seed_42\\fprs_1.csv",
+        "tprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1\\seed_42\\tprs_1.csv",
+        "recalls_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1\\seed_42\\recalls_1.csv",
+        "precisions_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1\\seed_42\\precisions_1.csv",
+        "runner_state": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1\\seed_42\\runner_state.json"
       },
       "source_sha256": {
-        "metrics": "6ca8170977ab8095daf7c5d6cda4024bdb56fa51a8bb4e9f8e9a63ed613b957d",
-        "summary": "dd38645666200b0e6c8f1d86788cc5b714aba5c021e4b8d1308f8392b2d5b0d9",
-        "config": "9105181cfb6ec4a5fce3d78ccf79d3cc9df70a93606a1dc83ad87be47c223c74",
+        "metrics": "3116f71902f7ee4be9d9cdcfff019f1069451fd6fad070a889d2885b83183910",
+        "summary": "c7d93531062c82f8aa44a38ca7a3ab7260b138284ec0f9889f996586f9a56413",
+        "config": "3b2ac2565492c11c218794ed9ce2bc2a7a8506b2a2626eb386ee49519d717248",
         "fprs_1.csv": "e337efe33197156fe09637d04e2521fa67ac68d92c5fcb3e63d0104fccac0f29",
         "tprs_1.csv": "ffcdb94094ada48c20cfa636e2ad788f2e10aeeea0b6f53f353892ee08cf0965",
         "recalls_1.csv": "4ad268be5c45467e5c0656cd454b0b3ae9f54b60579cfb5b2ca846d338f9f895",
         "precisions_1.csv": "8f9e9ea5833b2e5439bf9045fb74dcdbf50c7a29231c9fa714b09f6792d8d2ac",
-        "runner_state": "6b771244422e5929d7bde25563ce83be0cb44273e60258d1bbc2eb30d580a780"
+        "runner_state": "f9174979b6785b14d0f9b16edde76182f30d845dc4d12d3c481f304b57191c2d"
       },
       "raw_curve_areas": {
         "AUC": [
@@ -75,24 +75,24 @@
       "dataset": 1,
       "seed": 2024,
       "source_paths": {
-        "metrics": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\seed_2024\\metrics.csv",
-        "summary": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\seed_2024.txt",
-        "config": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\seed_2024\\experiment_config.json",
-        "fprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\seed_2024\\fprs_1.csv",
-        "tprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\seed_2024\\tprs_1.csv",
-        "recalls_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\seed_2024\\recalls_1.csv",
-        "precisions_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\seed_2024\\precisions_1.csv",
-        "runner_state": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\seed_2024\\runner_state.json"
+        "metrics": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1\\seed_2024\\metrics.csv",
+        "summary": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1\\seed_2024.txt",
+        "config": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1\\seed_2024\\experiment_config.json",
+        "fprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1\\seed_2024\\fprs_1.csv",
+        "tprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1\\seed_2024\\tprs_1.csv",
+        "recalls_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1\\seed_2024\\recalls_1.csv",
+        "precisions_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1\\seed_2024\\precisions_1.csv",
+        "runner_state": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1\\seed_2024\\runner_state.json"
       },
       "source_sha256": {
-        "metrics": "9df7147598c2bdf0a55f1c03fd3badb2c854bba982f76d8f6eba7ece18721857",
-        "summary": "316c9414de0111120f6948153333e770224917de6cf299484b42bd3b69d77aa3",
-        "config": "5122ccef8c4d2818a61de1475e4f3ac9378d868de4d91a0873d8b0d8237be122",
+        "metrics": "9391bb95c9d5787de579a490b8605bf9a42d7f905ff9006f1cc86bb1931b5c19",
+        "summary": "ec64ca54c895a68381c9a70f03a8cca706c60406e4d2ef12958ae103866777af",
+        "config": "46a51ba9b587f5791ca42182b7dbbad13c67b2857114f6f09d248a4232a57c28",
         "fprs_1.csv": "83e5127bce5a0be1dc209ba27bdb346953b1eec156e3286b9e25bc7154476feb",
         "tprs_1.csv": "476f797b90a456e4d3792bf289a2cd2a5c8314e4f57aea7e1351a8cd280874c1",
         "recalls_1.csv": "f982eac05024c321e95e319b75ba13436e6e6bf017857cdfc140241877a55c67",
         "precisions_1.csv": "5ad7994f4e1e32a715372f027f3df07faa9990a62c9256b3784cfeb11f2d49dc",
-        "runner_state": "b935f889d6f13fe5dee8fafad598ccb45dccfaac1c94577ec1ac7a1e5ad8378b"
+        "runner_state": "ab000dd28ab1e7b57aa0e3c28643276783a82403297dab09836ccf167a75253c"
       },
       "raw_curve_areas": {
         "AUC": [
@@ -115,24 +115,24 @@
       "dataset": 1,
       "seed": 3407,
       "source_paths": {
-        "metrics": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\seed_3407\\metrics.csv",
-        "summary": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\seed_3407.txt",
-        "config": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\seed_3407\\experiment_config.json",
-        "fprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\seed_3407\\fprs_1.csv",
-        "tprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\seed_3407\\tprs_1.csv",
-        "recalls_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\seed_3407\\recalls_1.csv",
-        "precisions_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\seed_3407\\precisions_1.csv",
-        "runner_state": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\seed_3407\\runner_state.json"
+        "metrics": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1\\seed_3407\\metrics.csv",
+        "summary": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1\\seed_3407.txt",
+        "config": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1\\seed_3407\\experiment_config.json",
+        "fprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1\\seed_3407\\fprs_1.csv",
+        "tprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1\\seed_3407\\tprs_1.csv",
+        "recalls_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1\\seed_3407\\recalls_1.csv",
+        "precisions_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1\\seed_3407\\precisions_1.csv",
+        "runner_state": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1\\seed_3407\\runner_state.json"
       },
       "source_sha256": {
-        "metrics": "5d9b5717dc5e73f7862348975c1bc7802fca083edb1436aa22515ccd0d09e355",
-        "summary": "1a36adff6ad54784d4d12f3453d59f7e559b8dcbb7aaff68105ce7479f60bfd3",
-        "config": "16844fd89004034549d82d5ba05607d7810adf52e58de0c162b17dbb2096d707",
+        "metrics": "58681b3d5375e4fad07c1da858be700e0f26f45f54e16bf800ef81583112c411",
+        "summary": "87e27a5f7b6b3a0f14a99b378e48f3338fb6391cda754904830fef0984b3088b",
+        "config": "36e7547bf4ad3cbe4afdfea9ed97922cf8583614025cf7b46ef66a6e0fec8292",
         "fprs_1.csv": "794a3cdefe491faf5ae24070996c9b720d60df9ff642a6adb8da547c25bed528",
         "tprs_1.csv": "d08d154292e5128599f37ba5ec8c87a270f7664fb0a539320823016cc2a2acfb",
         "recalls_1.csv": "dd91de39b79b89f7a6e218b3821296b80e76dce2b00572f5960b33ba481e0aa7",
         "precisions_1.csv": "466b524fddb3450796379cc3de4cfc1b68a5d220e997caf77b9106d934d020a0",
-        "runner_state": "181ec1b2b95c942d7d6854d07140e84c5f2ec41d734c3e0b037edf6164a72f96"
+        "runner_state": "a25c6cfa1ed1eee561406bb017e40b1268c7096aa37f035de9b195132f5f6572"
       },
       "raw_curve_areas": {
         "AUC": [
@@ -155,24 +155,24 @@
       "dataset": 2,
       "seed": 42,
       "source_paths": {
-        "metrics": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2\\seed_42\\metrics.csv",
-        "summary": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2\\seed_42.txt",
-        "config": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2\\seed_42\\experiment_config.json",
-        "fprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2\\seed_42\\fprs_1.csv",
-        "tprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2\\seed_42\\tprs_1.csv",
-        "recalls_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2\\seed_42\\recalls_1.csv",
-        "precisions_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2\\seed_42\\precisions_1.csv",
-        "runner_state": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2\\seed_42\\runner_state.json"
+        "metrics": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset2\\seed_42\\metrics.csv",
+        "summary": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset2\\seed_42.txt",
+        "config": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset2\\seed_42\\experiment_config.json",
+        "fprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset2\\seed_42\\fprs_1.csv",
+        "tprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset2\\seed_42\\tprs_1.csv",
+        "recalls_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset2\\seed_42\\recalls_1.csv",
+        "precisions_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset2\\seed_42\\precisions_1.csv",
+        "runner_state": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset2\\seed_42\\runner_state.json"
       },
       "source_sha256": {
-        "metrics": "2f2b599c9d7ac3685547d02b0df7ca3239ede61b7dd9e4b39ea734b0b532766d",
-        "summary": "6c0b572e5d07a4ded5504a3c1d1d278da8dc4600be5a8cb8ec647258b6083908",
-        "config": "41471f26099048496327d863580c33f48df2b956cd72eda3e75f6f0ddfcb4294",
+        "metrics": "361bbe49efe4db7c45c56f9cc1f96e2268974a1384c7b9ecf492f86ed8419c69",
+        "summary": "92f35e8a5c8bc5c5938114c6d7b84e810769b02545ed6bbbe82dd7878de1ee61",
+        "config": "2fb3f8ae3ba7216a399a482ab7f7aa077100daaab11d24403ea3e2c8e062f840",
         "fprs_1.csv": "54a9130ab80da3b304949294d3b69591535870fe28fbbe2b61fedafdcbeb36f4",
         "tprs_1.csv": "7cf610ce73e3daa0e8a95a84118729dbfd5f8d4474fbad9348d545528fc06e31",
         "recalls_1.csv": "9125c62641cb13dc8391643ab5fa45a096ffde82c4f4a3365ed2fd765f531d33",
         "precisions_1.csv": "f999472acb36c275e42658278c20d46ea503d2dda970b9b44084ae08a5cd5c2a",
-        "runner_state": "d64dd9a1ba35a594c866f1dd13b18f078f3d0eb994a62f920d4f6f4cf79ceb7f"
+        "runner_state": "5c6d152f2dcbc55c7ce7d59f489015c74f8c006d9c633ed03372e6d184103c2b"
       },
       "raw_curve_areas": {
         "AUC": [
@@ -195,24 +195,24 @@
       "dataset": 2,
       "seed": 2024,
       "source_paths": {
-        "metrics": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2\\seed_2024\\metrics.csv",
-        "summary": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2\\seed_2024.txt",
-        "config": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2\\seed_2024\\experiment_config.json",
-        "fprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2\\seed_2024\\fprs_1.csv",
-        "tprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2\\seed_2024\\tprs_1.csv",
-        "recalls_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2\\seed_2024\\recalls_1.csv",
-        "precisions_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2\\seed_2024\\precisions_1.csv",
-        "runner_state": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2\\seed_2024\\runner_state.json"
+        "metrics": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset2\\seed_2024\\metrics.csv",
+        "summary": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset2\\seed_2024.txt",
+        "config": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset2\\seed_2024\\experiment_config.json",
+        "fprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset2\\seed_2024\\fprs_1.csv",
+        "tprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset2\\seed_2024\\tprs_1.csv",
+        "recalls_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset2\\seed_2024\\recalls_1.csv",
+        "precisions_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset2\\seed_2024\\precisions_1.csv",
+        "runner_state": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset2\\seed_2024\\runner_state.json"
       },
       "source_sha256": {
-        "metrics": "18db15ab7690ff97bc1baea207007b92d8572282b10813862ba4c8f5b38f1d71",
-        "summary": "6374ef3729900dccbfbba4b816371c7bd1d90c59eb984ec22756b94b6c73db37",
-        "config": "e03bbac6846e7db53a5b161ee7dab861d5e2a06554e9843f91c585155184f828",
+        "metrics": "67b5d0247dca046fc47287fd3831c9c3f0b6e88fe7961bc993048d19671279e4",
+        "summary": "71fd297cf6b6c5a045cc71e3ce16ca8d45c40c22cde1d822cd2fe40e9344ca74",
+        "config": "7e6af79abb14ec5240670266e4ea472e0202a3036f77ddd146e1b8d6bd600217",
         "fprs_1.csv": "1def87a210c6edd9bee409dfc914051d3a4f134926411b967363560a5f2afc33",
         "tprs_1.csv": "a1d17fa60f9ccd90dbe7c4da5be6d0a2f982feca0fc4f0116b5d55ae17edd258",
         "recalls_1.csv": "82be06af28d5933f1e7d583769a3e9cd418c8e1130e2bd2271cf8d35300c86a2",
         "precisions_1.csv": "be380ab9edd5edbce34f5ebcc01997d4bbef67ef7c9c0d46a58d917dc546bce5",
-        "runner_state": "ad6dcb132114cd5ad5026d954900b575d1cc6520c179ae1ad544482236d8b2de"
+        "runner_state": "3286dd435c84424812ac85e4db3e0b76909fc31d890e23cf5b5147b24768b31e"
       },
       "raw_curve_areas": {
         "AUC": [
@@ -235,24 +235,24 @@
       "dataset": 2,
       "seed": 3407,
       "source_paths": {
-        "metrics": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2\\seed_3407\\metrics.csv",
-        "summary": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2\\seed_3407.txt",
-        "config": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2\\seed_3407\\experiment_config.json",
-        "fprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2\\seed_3407\\fprs_1.csv",
-        "tprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2\\seed_3407\\tprs_1.csv",
-        "recalls_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2\\seed_3407\\recalls_1.csv",
-        "precisions_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2\\seed_3407\\precisions_1.csv",
-        "runner_state": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2\\seed_3407\\runner_state.json"
+        "metrics": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset2\\seed_3407\\metrics.csv",
+        "summary": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset2\\seed_3407.txt",
+        "config": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset2\\seed_3407\\experiment_config.json",
+        "fprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset2\\seed_3407\\fprs_1.csv",
+        "tprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset2\\seed_3407\\tprs_1.csv",
+        "recalls_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset2\\seed_3407\\recalls_1.csv",
+        "precisions_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset2\\seed_3407\\precisions_1.csv",
+        "runner_state": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset2\\seed_3407\\runner_state.json"
       },
       "source_sha256": {
-        "metrics": "c8b98c1ee1c333ea3ecf40def162ba06443b52f72a5347ecfe6c4270d813c106",
-        "summary": "175b054f12b4e46fa6aa75d54ed9ba60ed8b2b1d633ad2f960cdd48f84bcd466",
-        "config": "748fdfa42a7fb46945aab5d09d834e7d5766a84119f856f62c76eadefa9d662a",
+        "metrics": "c8ac9d5a405fe9b62324e3e90f9d25abdce2a83100b93b269f554b5cf726ec9e",
+        "summary": "cffede66fa1e6b3ccb05f469c396101761c08d0fe998af39d150a11498502bff",
+        "config": "b821633d926899c45954947dd4d5691aaefa8102b5155539e60b9bdb9b3334ea",
         "fprs_1.csv": "0fb9e3642026044c29c4496db48a39b58890ed4eac82c48e9af35827ea558b90",
         "tprs_1.csv": "4570c8b172f192ce65728c37a24170b47b2a31bed48a3d90a26a84387ba3b578",
         "recalls_1.csv": "9e2d61d2cd1735e35a0bf41d924892b98648a8cd3d3337d58e7dd4186a422289",
         "precisions_1.csv": "4127cdfea454676ccfece6d6e3370f0139fcaf0b93c6c9451268687a74ea1f23",
-        "runner_state": "8717bdd906248717973bd633ca801767bbfea28308511ac16ce7a506c7b1cd08"
+        "runner_state": "a19860714a4716cc247d3fd9103b4a909b8d329b9a0c56c74e13c26af584e6f7"
       },
       "raw_curve_areas": {
         "AUC": [
@@ -275,24 +275,24 @@
       "dataset": 3,
       "seed": 42,
       "source_paths": {
-        "metrics": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3\\seed_42\\metrics.csv",
-        "summary": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3\\seed_42.txt",
-        "config": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3\\seed_42\\experiment_config.json",
-        "fprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3\\seed_42\\fprs_1.csv",
-        "tprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3\\seed_42\\tprs_1.csv",
-        "recalls_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3\\seed_42\\recalls_1.csv",
-        "precisions_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3\\seed_42\\precisions_1.csv",
-        "runner_state": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3\\seed_42\\runner_state.json"
+        "metrics": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset3\\seed_42\\metrics.csv",
+        "summary": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset3\\seed_42.txt",
+        "config": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset3\\seed_42\\experiment_config.json",
+        "fprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset3\\seed_42\\fprs_1.csv",
+        "tprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset3\\seed_42\\tprs_1.csv",
+        "recalls_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset3\\seed_42\\recalls_1.csv",
+        "precisions_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset3\\seed_42\\precisions_1.csv",
+        "runner_state": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset3\\seed_42\\runner_state.json"
       },
       "source_sha256": {
-        "metrics": "7f381b275fcbc47ddab6dff49e201929e3eed8e7ff2e3f41e56aa566633b3656",
-        "summary": "5c0b27d212dd7a039c1c4227cb03c1b6d20e66bac609cf00e642887542a6d4fa",
-        "config": "f4a4e927dd9099b37009000642e3eb41802d2b10bbff83aaea63d6f2ff3ba387",
+        "metrics": "eb2814804c8eebbb79278edd685254f3fbee9595664df38788d96d969313ec1a",
+        "summary": "c873d2e5690db915a5a61e57190f84026e710d929153dbb1d2b4e90cab057994",
+        "config": "5cd0c7c86f29832d181d446b7b750d39401058ec153e44b40a4127b406841cac",
         "fprs_1.csv": "45a31da495be5bf54236f42595197773fd6655fa9b8b0486df320016df1f26f8",
         "tprs_1.csv": "26f03fb3a93afe87e88fd1553b15286d18d4309b04bdd78c7715897907cb3e63",
         "recalls_1.csv": "d2fe538c7691881c9753557c14d6b3fdcfc26f1f5a24880b14ffea55c8fd199c",
         "precisions_1.csv": "eb5fd3a4a6b3b6f7399b7865c83921e0d9cf67010c99bf332c65517d69209b94",
-        "runner_state": "d55fa88ee2737aa1d085d8f3892fcdbbf5610fe51b9f8d6b3bf6fd2eb376a8a9"
+        "runner_state": "579df7b88dcf69e9fd4b00650afcd25beb20030a9aa5ed663a320c5569e5232a"
       },
       "raw_curve_areas": {
         "AUC": [
@@ -315,24 +315,24 @@
       "dataset": 3,
       "seed": 2024,
       "source_paths": {
-        "metrics": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3\\seed_2024\\metrics.csv",
-        "summary": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3\\seed_2024.txt",
-        "config": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3\\seed_2024\\experiment_config.json",
-        "fprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3\\seed_2024\\fprs_1.csv",
-        "tprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3\\seed_2024\\tprs_1.csv",
-        "recalls_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3\\seed_2024\\recalls_1.csv",
-        "precisions_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3\\seed_2024\\precisions_1.csv",
-        "runner_state": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3\\seed_2024\\runner_state.json"
+        "metrics": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset3\\seed_2024\\metrics.csv",
+        "summary": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset3\\seed_2024.txt",
+        "config": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset3\\seed_2024\\experiment_config.json",
+        "fprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset3\\seed_2024\\fprs_1.csv",
+        "tprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset3\\seed_2024\\tprs_1.csv",
+        "recalls_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset3\\seed_2024\\recalls_1.csv",
+        "precisions_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset3\\seed_2024\\precisions_1.csv",
+        "runner_state": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset3\\seed_2024\\runner_state.json"
       },
       "source_sha256": {
-        "metrics": "7b38dfe29a71c62f0c4e674f9f4f2e4a7f42145b9bfc9fbbd3b2d0e7521a57d0",
-        "summary": "89c7a4abbefdef4f5e9a6cb777815007d84d047ac9b616d971a9b40880fca323",
-        "config": "f87f3e5ec9e498cd21efdff745f1eb8dd884d28c7a9032d8d8375a8c5a547c42",
+        "metrics": "194936af6661464d146654b92406bf6a10630eb1b835c99aca63d46437f536fe",
+        "summary": "3618f43e8a9a24616e9e1abca477ad92dca024234ce5cd9e583bcba23fc32a5d",
+        "config": "744eb94a952115ba3af0a3a33edab90a06be888fd1b1c893dd0ab2abac515aa7",
         "fprs_1.csv": "8db734a77364249511d993ce2675c2165f44b20bd9cbf6d5ae6201108382f676",
         "tprs_1.csv": "54e0f31319b73e7300805eeec039c886f06b880dab41ec488a422a4d658f9a78",
         "recalls_1.csv": "fe959992696370062e2884b9d2bd25a6619b08f973d5be84a61f7351393ecb19",
         "precisions_1.csv": "8809d2c91289dc156a1fb93df1690082268212324ee41f150d6b400bc58a326a",
-        "runner_state": "7a0d2dc10b3610332b8a7cb855753c179fa3a411bdc1b162842f6ab06bfa57bf"
+        "runner_state": "1817dead8cb4d6f95cd769501a3f83065550e349f43bf35c9e73018944ab80a8"
       },
       "raw_curve_areas": {
         "AUC": [
@@ -355,24 +355,24 @@
       "dataset": 3,
       "seed": 3407,
       "source_paths": {
-        "metrics": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3\\seed_3407\\metrics.csv",
-        "summary": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3\\seed_3407.txt",
-        "config": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3\\seed_3407\\experiment_config.json",
-        "fprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3\\seed_3407\\fprs_1.csv",
-        "tprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3\\seed_3407\\tprs_1.csv",
-        "recalls_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3\\seed_3407\\recalls_1.csv",
-        "precisions_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3\\seed_3407\\precisions_1.csv",
-        "runner_state": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3\\seed_3407\\runner_state.json"
+        "metrics": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset3\\seed_3407\\metrics.csv",
+        "summary": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset3\\seed_3407.txt",
+        "config": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset3\\seed_3407\\experiment_config.json",
+        "fprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset3\\seed_3407\\fprs_1.csv",
+        "tprs_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset3\\seed_3407\\tprs_1.csv",
+        "recalls_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset3\\seed_3407\\recalls_1.csv",
+        "precisions_1.csv": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset3\\seed_3407\\precisions_1.csv",
+        "runner_state": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset3\\seed_3407\\runner_state.json"
       },
       "source_sha256": {
-        "metrics": "84ce1a8dea12cd4bf66f1053f503b9b62c23d10baad81f99248577ec4af1482f",
-        "summary": "31f6d882788764629016692fcbd4942795180f5c7134454f905b4541b6351f9b",
-        "config": "98301e88a233a64a5685878ebe9ece63fae2468d8ff5ddd9da12a564b94f92d1",
+        "metrics": "2c263cff6e393901ffa022e9b59b9cbe9faebf57d2ce7a312048191d8695e8d9",
+        "summary": "dd3c97bdc9d8fd6227a240402abb3504b48ee8b99f1ef75541c98d83ed8908e0",
+        "config": "b519a3da61a5db318bdec1228f4d6581429fcac76ed19f70a0e72e494cc9f8ab",
         "fprs_1.csv": "1931b71fb3c1276a26285412d517b98ea8ff47c39b0f4786904f0bfcca75252f",
         "tprs_1.csv": "bba7d3a49b21f8b4bd98ce7c9317ea983d72433463bd3fd3b27d805d391facd2",
         "recalls_1.csv": "0552d19d7a7658022aa173a383aa5a7c8b9ec6258213cf617d5c34b8da4a4f49",
         "precisions_1.csv": "c21513602c9ec4617d1a5373d932c9e4869c0bd0fe2b26a1a311727dbc679704",
-        "runner_state": "b67caf6df8113ad72009e9f314023d6fa93e7e5fa0082b1fe129a7ea0beef5b8"
+        "runner_state": "209931eaeb4579d1ef63ef25fb980febebb8f1bce0b52799134100b2b50221fe"
       },
       "raw_curve_areas": {
         "AUC": [
@@ -404,39 +404,39 @@
       "n_folds_per_seed": 5,
       "metric_summaries": {
         "Accuracy": {
-          "mean": 0.91152,
-          "sd_ddof1": 0.0051711507423396474,
+          "mean": 0.90518,
+          "sd_ddof1": 0.0035402259814875667,
           "seed_means": [
-            0.90948,
-            0.90768,
-            0.9174
+            0.9029200000000001,
+            0.90336,
+            0.90926
           ]
         },
         "Precision": {
-          "mean": 0.9094533333333333,
-          "sd_ddof1": 0.007762585479937269,
+          "mean": 0.8986466666666667,
+          "sd_ddof1": 0.006010535195249529,
           "seed_means": [
-            0.91104,
-            0.90102,
-            0.9163
+            0.8957200000000001,
+            0.89466,
+            0.90556
           ]
         },
         "Recall": {
-          "mean": 0.9148666666666667,
-          "sd_ddof1": 0.005417170233002954,
+          "mean": 0.9139266666666667,
+          "sd_ddof1": 0.0013239838871124366,
           "seed_means": [
-            0.9088,
-            0.9165800000000001,
-            0.91922
+            0.9124,
+            0.91476,
+            0.91462
           ]
         },
         "F1": {
-          "mean": 0.9118333333333334,
-          "sd_ddof1": 0.004969399695469601,
+          "mean": 0.9058933333333333,
+          "sd_ddof1": 0.0030989245446337386,
           "seed_means": [
-            0.9095,
-            0.90846,
-            0.91754
+            0.90386,
+            0.90436,
+            0.90946
           ]
         },
         "AUC": {
@@ -492,39 +492,39 @@
       "n_folds_per_seed": 5,
       "metric_summaries": {
         "Accuracy": {
-          "mean": 0.8950333333333333,
-          "sd_ddof1": 0.0026931270548069177,
+          "mean": 0.8905666666666666,
+          "sd_ddof1": 0.004420739003077784,
           "seed_means": [
-            0.89336,
-            0.8936000000000001,
-            0.8981399999999999
+            0.8861,
+            0.89066,
+            0.89494
           ]
         },
         "Precision": {
-          "mean": 0.88388,
-          "sd_ddof1": 0.011876885113530359,
+          "mean": 0.8856933333333333,
+          "sd_ddof1": 0.011344237891252737,
           "seed_means": [
-            0.88496,
-            0.8715,
-            0.89518
+            0.8761599999999999,
+            0.88268,
+            0.89824
           ]
         },
         "Recall": {
-          "mean": 0.9113333333333333,
-          "sd_ddof1": 0.012589874238185758,
+          "mean": 0.8989666666666667,
+          "sd_ddof1": 0.006991547277486786,
           "seed_means": [
-            0.9049,
-            0.92584,
-            0.90326
+            0.90272,
+            0.90328,
+            0.8909
           ]
         },
         "F1": {
-          "mean": 0.89688,
-          "sd_ddof1": 0.0021182067887720434,
+          "mean": 0.8914333333333333,
+          "sd_ddof1": 0.003329043906789624,
           "seed_means": [
-            0.89462,
-            0.8972,
-            0.89882
+            0.88788,
+            0.89194,
+            0.8944799999999999
           ]
         },
         "AUC": {
@@ -580,39 +580,39 @@
       "n_folds_per_seed": 5,
       "metric_summaries": {
         "Accuracy": {
-          "mean": 0.9088333333333334,
-          "sd_ddof1": 0.006162477856620071,
+          "mean": 0.9000666666666667,
+          "sd_ddof1": 0.006960469332834793,
           "seed_means": [
-            0.91448,
-            0.9022600000000001,
-            0.90976
+            0.90698,
+            0.89306,
+            0.90016
           ]
         },
         "Precision": {
-          "mean": 0.9102933333333334,
-          "sd_ddof1": 0.008390097337536286,
+          "mean": 0.8873466666666667,
+          "sd_ddof1": 0.016616441656784803,
           "seed_means": [
-            0.91866,
-            0.90188,
-            0.91034
+            0.90644,
+            0.87616,
+            0.87944
           ]
         },
         "Recall": {
-          "mean": 0.9076933333333334,
-          "sd_ddof1": 0.003604238245917352,
+          "mean": 0.91786,
+          "sd_ddof1": 0.008929680845360555,
           "seed_means": [
-            0.91,
-            0.90354,
-            0.90954
+            0.91002,
+            0.91598,
+            0.92758
           ]
         },
         "F1": {
-          "mean": 0.9088066666666667,
-          "sd_ddof1": 0.005893125939035535,
+          "mean": 0.9018866666666667,
+          "sd_ddof1": 0.006007007019584162,
           "seed_means": [
-            0.91414,
-            0.90248,
-            0.9098
+            0.90736,
+            0.89546,
+            0.90284
           ]
         },
         "AUC": {
@@ -751,14 +751,14 @@
         "k_folds": 5,
         "inner_val_ratio": 0.2,
         "dataset_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\Dataset1",
-        "result_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1",
-        "preprocess_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\preprocessed\\dataset1",
+        "result_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1",
+        "preprocess_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\preprocessed\\dataset1",
         "snf_k": 20,
         "snf_iterations": 10,
         "graph_k": 30
       },
-      "configuration_source": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\seed_42\\experiment_config.json",
-      "configuration_sha256": "9105181cfb6ec4a5fce3d78ccf79d3cc9df70a93606a1dc83ad87be47c223c74"
+      "configuration_source": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1\\seed_42\\experiment_config.json",
+      "configuration_sha256": "3b2ac2565492c11c218794ed9ce2bc2a7a8506b2a2626eb386ee49519d717248"
     },
     {
       "dataset": 1,
@@ -799,14 +799,14 @@
         "k_folds": 5,
         "inner_val_ratio": 0.2,
         "dataset_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\Dataset1",
-        "result_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1",
-        "preprocess_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\preprocessed\\dataset1",
+        "result_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1",
+        "preprocess_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\preprocessed\\dataset1",
         "snf_k": 20,
         "snf_iterations": 10,
         "graph_k": 30
       },
-      "configuration_source": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\seed_2024\\experiment_config.json",
-      "configuration_sha256": "5122ccef8c4d2818a61de1475e4f3ac9378d868de4d91a0873d8b0d8237be122"
+      "configuration_source": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1\\seed_2024\\experiment_config.json",
+      "configuration_sha256": "46a51ba9b587f5791ca42182b7dbbad13c67b2857114f6f09d248a4232a57c28"
     },
     {
       "dataset": 1,
@@ -847,14 +847,14 @@
         "k_folds": 5,
         "inner_val_ratio": 0.2,
         "dataset_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\Dataset1",
-        "result_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1",
-        "preprocess_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\preprocessed\\dataset1",
+        "result_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1",
+        "preprocess_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\preprocessed\\dataset1",
         "snf_k": 20,
         "snf_iterations": 10,
         "graph_k": 30
       },
-      "configuration_source": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset1\\seed_3407\\experiment_config.json",
-      "configuration_sha256": "16844fd89004034549d82d5ba05607d7810adf52e58de0c162b17dbb2096d707"
+      "configuration_source": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset1\\seed_3407\\experiment_config.json",
+      "configuration_sha256": "36e7547bf4ad3cbe4afdfea9ed97922cf8583614025cf7b46ef66a6e0fec8292"
     },
     {
       "dataset": 2,
@@ -895,14 +895,14 @@
         "k_folds": 5,
         "inner_val_ratio": 0.2,
         "dataset_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\Dataset2",
-        "result_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2",
-        "preprocess_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\preprocessed\\dataset2",
+        "result_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset2",
+        "preprocess_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\preprocessed\\dataset2",
         "snf_k": 20,
         "snf_iterations": 10,
         "graph_k": 30
       },
-      "configuration_source": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2\\seed_42\\experiment_config.json",
-      "configuration_sha256": "41471f26099048496327d863580c33f48df2b956cd72eda3e75f6f0ddfcb4294"
+      "configuration_source": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset2\\seed_42\\experiment_config.json",
+      "configuration_sha256": "2fb3f8ae3ba7216a399a482ab7f7aa077100daaab11d24403ea3e2c8e062f840"
     },
     {
       "dataset": 2,
@@ -943,14 +943,14 @@
         "k_folds": 5,
         "inner_val_ratio": 0.2,
         "dataset_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\Dataset2",
-        "result_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2",
-        "preprocess_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\preprocessed\\dataset2",
+        "result_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset2",
+        "preprocess_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\preprocessed\\dataset2",
         "snf_k": 20,
         "snf_iterations": 10,
         "graph_k": 30
       },
-      "configuration_source": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2\\seed_2024\\experiment_config.json",
-      "configuration_sha256": "e03bbac6846e7db53a5b161ee7dab861d5e2a06554e9843f91c585155184f828"
+      "configuration_source": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset2\\seed_2024\\experiment_config.json",
+      "configuration_sha256": "7e6af79abb14ec5240670266e4ea472e0202a3036f77ddd146e1b8d6bd600217"
     },
     {
       "dataset": 2,
@@ -991,14 +991,14 @@
         "k_folds": 5,
         "inner_val_ratio": 0.2,
         "dataset_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\Dataset2",
-        "result_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2",
-        "preprocess_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\preprocessed\\dataset2",
+        "result_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset2",
+        "preprocess_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\preprocessed\\dataset2",
         "snf_k": 20,
         "snf_iterations": 10,
         "graph_k": 30
       },
-      "configuration_source": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset2\\seed_3407\\experiment_config.json",
-      "configuration_sha256": "748fdfa42a7fb46945aab5d09d834e7d5766a84119f856f62c76eadefa9d662a"
+      "configuration_source": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset2\\seed_3407\\experiment_config.json",
+      "configuration_sha256": "b821633d926899c45954947dd4d5691aaefa8102b5155539e60b9bdb9b3334ea"
     },
     {
       "dataset": 3,
@@ -1039,14 +1039,14 @@
         "k_folds": 5,
         "inner_val_ratio": 0.2,
         "dataset_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\Dataset3",
-        "result_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3",
-        "preprocess_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\preprocessed\\dataset3",
+        "result_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset3",
+        "preprocess_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\preprocessed\\dataset3",
         "snf_k": 20,
         "snf_iterations": 10,
         "graph_k": 30
       },
-      "configuration_source": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3\\seed_42\\experiment_config.json",
-      "configuration_sha256": "f4a4e927dd9099b37009000642e3eb41802d2b10bbff83aaea63d6f2ff3ba387"
+      "configuration_source": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset3\\seed_42\\experiment_config.json",
+      "configuration_sha256": "5cd0c7c86f29832d181d446b7b750d39401058ec153e44b40a4127b406841cac"
     },
     {
       "dataset": 3,
@@ -1087,14 +1087,14 @@
         "k_folds": 5,
         "inner_val_ratio": 0.2,
         "dataset_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\Dataset3",
-        "result_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3",
-        "preprocess_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\preprocessed\\dataset3",
+        "result_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset3",
+        "preprocess_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\preprocessed\\dataset3",
         "snf_k": 20,
         "snf_iterations": 10,
         "graph_k": 30
       },
-      "configuration_source": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3\\seed_2024\\experiment_config.json",
-      "configuration_sha256": "f87f3e5ec9e498cd21efdff745f1eb8dd884d28c7a9032d8d8375a8c5a547c42"
+      "configuration_source": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset3\\seed_2024\\experiment_config.json",
+      "configuration_sha256": "744eb94a952115ba3af0a3a33edab90a06be888fd1b1c893dd0ab2abac515aa7"
     },
     {
       "dataset": 3,
@@ -1135,14 +1135,14 @@
         "k_folds": 5,
         "inner_val_ratio": 0.2,
         "dataset_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\Dataset3",
-        "result_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3",
-        "preprocess_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\preprocessed\\dataset3",
+        "result_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset3",
+        "preprocess_dir": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\preprocessed\\dataset3",
         "snf_k": 20,
         "snf_iterations": 10,
         "graph_k": 30
       },
-      "configuration_source": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed\\results\\dataset3\\seed_3407\\experiment_config.json",
-      "configuration_sha256": "98301e88a233a64a5685878ebe9ece63fae2468d8ff5ddd9da12a564b94f92d1"
+      "configuration_source": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed_Val_Accuracy_Refit\\results\\dataset3\\seed_3407\\experiment_config.json",
+      "configuration_sha256": "b519a3da61a5db318bdec1228f4d6581429fcac76ed19f70a0e72e494cc9f8ab"
     }
   ]
 }

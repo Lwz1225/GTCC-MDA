@@ -1,0 +1,49 @@
+{
+  "test_data": "synthetic only; not manuscript results",
+  "python": "D:\\Anaconda\\envs\\pytorch\\python.exe",
+  "original": "E:\\论文投稿\\第六篇\\graphormer-NAG-server-data1\\GTCC_MDA_Multi_Seed",
+  "datasets": [
+    {
+      "dataset": 1,
+      "folds": 2,
+      "test_scores_exact_match": true,
+      "AUC": [
+        0.45,
+        0.53
+      ],
+      "AUPR": [
+        0.4427,
+        0.5597
+      ],
+      "original_sources_unchanged": true
+    },
+    {
+      "dataset": 2,
+      "folds": 2,
+      "test_scores_exact_match": true,
+      "AUC": [
+        0.45,
+        0.53
+      ],
+      "AUPR": [
+        0.4427,
+        0.5597
+      ],
+      "original_sources_unchanged": true
+    },
+    {
+      "dataset": 3,
+      "folds": 2,
+      "test_scores_exact_match": true,
+      "AUC": [
+        0.45,
+        0.53
+      ],
+      "AUPR": [
+        0.4427,
+        0.5597
+      ],
+      "original_sources_unchanged": true
+    }
+  ]
+}
